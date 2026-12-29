@@ -3,11 +3,99 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Annuaire Prisons FR — Coordonnées, DISP, Virement &amp; Démarches</title>
+    <title>Annuaire Prisons FR — Téléphone, DISP, RIB, permis de visite &amp; courrier</title>
     <meta
       name="description"
-      content="Annuaire simple et rapide des établissements pénitentiaires français et des 10 DISP : contacts directs, règles de virement/RIB, permis de visite, courrier et colis."
+      content="Annuaire rapide et gratuit des 188 établissements pénitentiaires français et des 10 DISP : téléphones officiels, envoi d'argent (virement/RIB &amp; générateur de libellé), permis de visite, courrier et colis — droit au but."
     />
+    <meta
+      name="keywords"
+      content="annuaire prisons France, téléphone prison, permis de visite prison, envoyer argent détenu, RIB prison, libellé virement numéro écrou, DISP pénitentiaire, maison d'arrêt contact, courrier détenu"
+    />
+    <meta name="author" content="Claude Mensah" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1E3A5F" />
+    <link rel="canonical" href="https://claude-mensah.github.io/annuaire-prisons-fr/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph / LinkedIn / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Annuaire Prisons FR" />
+    <meta property="og:title" content="Annuaire Prisons FR — Contacts, 10 DISP, RIB &amp; permis de visite" />
+    <meta
+      property="og:description"
+      content="Accès direct aux coordonnées officielles des 188 prisons françaises, aux 10 DISP, au générateur de libellé de virement et aux règles de permis de visite et de courrier."
+    />
+    <meta property="og:url" content="https://claude-mensah.github.io/annuaire-prisons-fr/" />
+    <meta property="og:image" content="https://claude-mensah.github.io/annuaire-prisons-fr/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Aperçu de l'Annuaire Prisons FR — contacts officiels, 10 DISP et démarches" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Annuaire Prisons FR — Contacts officiels &amp; démarches" />
+    <meta
+      name="twitter:description"
+      content="188 établissements pénitentiaires et 10 DISP, règles de virement/RIB, permis de visite et courrier en un écran, gratuit et open source."
+    />
+    <meta name="twitter:image" content="https://claude-mensah.github.io/annuaire-prisons-fr/og-image.png" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Annuaire Prisons FR",
+            "url": "https://claude-mensah.github.io/annuaire-prisons-fr/",
+            "inLanguage": "fr-FR",
+            "applicationCategory": "ReferenceApplication",
+            "operatingSystem": "Web",
+            "description": "Annuaire civique gratuit et open source des 188 établissements pénitentiaires français et des 10 Directions interrégionales (DISP), avec générateur local de libellé de virement et d'enveloppe courrier.",
+            "isAccessibleForFree": true,
+            "license": "https://opensource.org/licenses/MIT",
+            "author": {
+              "@type": "Person",
+              "name": "Claude Mensah",
+              "url": "https://github.com/claude-mensah"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Comment envoyer de l'argent à une personne détenue en France ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "L'envoi d'argent s'effectue uniquement par virement bancaire sur le RIB officiel de l'établissement pénitentiaire. Indiquez obligatoirement le numéro d'écrou, le nom et le prénom de la personne détenue dans le libellé du virement."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "À qui demander un permis de visite en prison ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Si la personne est prévenue (en attente de jugement), la demande s'adresse au juge d'instruction ou au procureur de la République. Si elle est condamnée définitivement, la demande s'adresse au chef de l'établissement pénitentiaire."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Peut-on envoyer des colis librement à un détenu ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Non. L'envoi de colis est soumis à l'autorisation préalable du chef d'établissement selon le règlement intérieur local. Le linge et les effets autorisés doivent respecter les règles de la prison concernée."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,6 +105,21 @@
   </head>
   <body class="bg-canvas text-ink antialiased selection:bg-slateaccent/15 selection:text-slateaccent">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:720px;margin:2rem auto;padding:1rem;font-family:sans-serif;line-height:1.6;">
+        <h1>Annuaire Prisons FR — Coordonnées des prisons françaises &amp; 10 DISP</h1>
+        <p>
+          Cette application nécessite JavaScript pour la recherche interactive. Les données officielles issues de
+          <code>api-lannuaire.service-public.fr</code> sont accessibles directement :
+        </p>
+        <ul>
+          <li><a href="./data/establishments.json">Liste des 188 établissements pénitentiaires (JSON)</a></li>
+          <li><a href="./data/disps.json">Les 10 Directions interrégionales — DISP (JSON)</a></li>
+          <li><a href="./data/rules_national.json">Règles nationales pratiques (JSON)</a></li>
+          <li><a href="https://github.com/claude-mensah/annuaire-prisons-fr">Code source et contribution sur GitHub</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
