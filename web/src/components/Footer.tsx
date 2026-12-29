@@ -36,6 +36,10 @@ export function Footer({ updatedAt }: FooterProps) {
               <span>MAJ {formatShortDate(updatedAt)}</span>
             </>
           )}
+          <span aria-hidden="true">·</span>
+          <span className="font-medium text-amber-800">
+            Avant tout virement, contrôlez le RIB auprès de la régie des comptes nominatifs.
+          </span>
         </div>
 
         <div className="flex items-center gap-3">

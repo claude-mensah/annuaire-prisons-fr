@@ -43,6 +43,7 @@ DATA_DIR = ROOT_DIR / "data"
 PROCESSED_DIR = DATA_DIR / "processed"
 WEB_DATA_DIR = ROOT_DIR / "web" / "public" / "data"
 RIB_CONTRIBUES_PATH = DATA_DIR / "rib_contribues.json"
+INFOS_CONTRIBUEES_PATH = DATA_DIR / "infos_contribuees.json"
 JUSTICE_ENRICHMENT_PATH = DATA_DIR / "justice_gouv_enrichment.json"
 PRISONS_FR_DATA_PATH = (
     ROOT_DIR.parent / "prisons-fr-data" / "data" / "processed" / "establishments_latest.json"
@@ -729,6 +730,7 @@ def build_establishments(
     region_names: dict[str, str],
     session: requests.Session | None = None,
     justice_enrichment: dict[str, dict[str, Any]] | None = None,
+    contributed_infos: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Construit la liste normalisée et enrichie des établissements pénitentiaires."""
     disp_by_code = {d["code"]: d for d in disps}
@@ -781,6 +783,28 @@ def build_establishments(
         disp_code = stats["disp_code"] if stats else None
         disp = disp_by_code.get(disp_code) if disp_code else None
         rib = contributed_ribs.get(rec_id)
+        extra = (contributed_infos or {}).get(rec_id) or {}
+
+        # Backfill phone/address strictly when absent from official APIs
+        if not telephone and extra.get("telephone_fallback"):
+            telephone = _clean_str(extra.get("telephone_fallback"))
+            if telephone and not telephones:
+                telephones = [{"valeur": telephone, "description": "complément vérifié"}]
+        if not adresse and extra.get("adresse_fallback"):
+            addr_fb = _clean_str(extra.get("adresse_fallback"))
+            if addr_fb:
+                adresse = {
+                    "type_adresse": "postale",
+                    "lignes": [addr_fb],
+                    "code_postal": None,
+                    "nom_commune": commune,
+                    "commune": commune,
+                    "pays": "France",
+                    "complete": addr_fb,
+                    "full": addr_fb,
+                    "latitude": None,
+                    "longitude": None,
+                }
 
         establishments.append(
             {
@@ -798,6 +822,10 @@ def build_establishments(
                 "url_service_public": _clean_str(rec.get("url_service_public")),
                 "url_justice": url_justice,
                 "description": description,
+                "parloir_telephone": _clean_str(extra.get("parloir_telephone")),
+                "parloir_horaires": _clean_str(extra.get("parloir_horaires")),
+                "spip": _clean_str(extra.get("spip")),
+                "chef_etablissement": _clean_str(extra.get("chef_etablissement")),
                 "code_insee_commune": code_insee,
                 "commune": commune,
                 "code_departement": geo["code_departement"],
@@ -943,10 +971,16 @@ def main() -> None:
     print("3. Récupération des établissements pénitentiaires...")
     raw_estabs = fetch_all_records(ESTABLISHMENTS_WHERE, page_size=100, session=session)
 
-    print("4. Chargement optionnel de prisons-fr-data (lecture seule), justice_gouv_enrichment.json et rib_contribues.json...")
+    print("4. Chargement optionnel de prisons-fr-data (lecture seule), justice_gouv_enrichment.json, rib_contribues.json et infos_contribuees.json...")
     stats_records = load_prisons_fr_data(PRISONS_FR_DATA_PATH)
     justice_enrichment = load_justice_enrichment(JUSTICE_ENRICHMENT_PATH)
     contributed_ribs = load_contributed_ribs(RIB_CONTRIBUES_PATH)
+    contributed_infos: dict[str, dict[str, Any]] = {}
+    if INFOS_CONTRIBUEES_PATH.exists():
+        with INFOS_CONTRIBUEES_PATH.open(encoding="utf-8") as fh:
+            raw_infos = json.load(fh)
+            if isinstance(raw_infos, dict):
+                contributed_infos = raw_infos
 
     print("5. Construction et enrichissement des fiches...")
     establishments = build_establishments(
@@ -959,6 +993,7 @@ def main() -> None:
         region_names,
         session=session,
         justice_enrichment=justice_enrichment,
+        contributed_infos=contributed_infos,
     )
     rules_national = build_rules_national()
 
@@ -978,6 +1013,9 @@ def main() -> None:
             "with_address": sum(1 for e in establishments if e["adresse"]),
             "with_url_justice": sum(1 for e in establishments if e["url_justice"]),
             "with_description": sum(1 for e in establishments if e["description"]),
+            "with_parloir_phone": sum(1 for e in establishments if e["parloir_telephone"]),
+            "with_parloir_hours": sum(1 for e in establishments if e["parloir_horaires"]),
+            "with_spip": sum(1 for e in establishments if e["spip"]),
             "with_capacity": sum(1 for e in establishments if e["capacite_operationnelle"] is not None),
             "by_type": dict(sorted(type_counts.items())),
         },

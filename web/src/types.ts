@@ -40,6 +40,10 @@ export interface Establishment {
   url_service_public: string | null;
   url_justice?: string | null;
   description?: string | null;
+  parloir_telephone?: string | null;
+  parloir_horaires?: string | null;
+  spip?: string | null;
+  chef_etablissement?: string | null;
   code_insee_commune: string | null;
   commune: string | null;
   code_departement: string | null;

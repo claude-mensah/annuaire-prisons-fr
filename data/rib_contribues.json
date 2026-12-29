@@ -1,23 +1,253 @@
 {
-  "9ef708d1-f364-4913-9057-24fb819c470b": {
-    "titulaire": "CP PARIS LA SANTE REGIE DES COMPTES NOMINATIFS",
-    "iban": "FR76 1007 1750 0000 0010 0073 315",
+  "00394d5e-6fbd-4704-9b1d-0f00ec15a531": {
+    "titulaire": "RIB MA Saint Malo – AP – REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1350 0000 0010 0532 956",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2026/05/RIB-CP-PLS-2026.pdf",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-saint-malo/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2026-05-20) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TPRENNES TRESORERIE GALE. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "935f38d8-9cce-420c-b9bf-23add151c6da": {
-    "titulaire": "détenue titulaire d’un compte nominatif",
-    "iban": "FR76 1007 1400 0000 0010 0017 867",
+  "09ad4b23-0d87-46ea-b629-bd3bfd3a7edc": {
+    "titulaire": "REGIE DE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1100 0000 0010 0018 369",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-villenauxe-la-grande/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "0cdbb8df-9c8c-4c87-9fc1-f440d1b44584": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de Fontenay-le-Comte",
+    "iban": "FR76 1007 1850 0000 0010 0038 551",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-fontenay-le-comte/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "0d5cfb98-3e36-4498-b12e-178d5bd0d3b4": {
+    "titulaire": "REGIE MAISON D'ARRET COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1190 0000 0010 0107 342",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2024/11/RIB-site-internet-1-12-2024_MDM.pdf",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-tulle/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2024-11-27) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97 OK — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "0f9ee827-b3aa-497c-8ec2-2deee47ceec6": {
+    "titulaire": "MA GRENOBLE-VARCES AP régie comptes nominatifs",
+    "iban": "FR76 1007 1380 0000 0010 0054 075",
+    "bic": "TRPUFRF1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-grenoble-varces/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). BIC imprimé TRPUFRF1 sur la fiche (voir anomalies). Mod-97 OK. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "125a6b69-2772-4926-99c0-80887c5a04a1": {
+    "titulaire": "DR TARASCON AP Régie comptes nominatifs",
+    "iban": "FR76 1007 1130 0000 0010 0614 539",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-tarascon/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97 OK — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "14d74df2-fd2f-4346-9db1-d4fa51e89f35": {
+    "titulaire": "CP BOURG EN BRESSE",
+    "iban": "FR76 1007 1010 0000 0010 0400 331",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://www.acafad.fr/wp-content/uploads/2023/06/Envoyer-de-largent.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Association familles ACAFAD (accueil familles de l'établissement), note d'information virements; IBAN mod-97 valide. Livret GEPSA consulté, annexe RIB non lisible en texte. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "1683751d-25e7-4169-a916-7b5c0bdc7194": {
+    "titulaire": "Centre pénitentiaire Villefranche-sur-Saône – AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1690 0000 0010 0460 232",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-villefranche-sur-saone/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); domiciliation TP LYON — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "1c074536-3823-4217-a474-de5b22dfa4a1": {
+    "titulaire": "AP – REGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1100 0000 0010 0018 563",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-troyes-lavau/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "1c59e481-9b0f-47e8-8ec6-978bd61d1526": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de La Roche-sur-Yon",
+    "iban": "FR76 1007 1850 0000 0010 0038 454",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-la-roche-sur-yon/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "1e695aa1-7dc7-4d95-b1be-efc49229c1d4": {
+    "titulaire": "Régie des comptes nominatifs CP Béziers",
+    "iban": "FR76 1007 1340 0000 0010 0406 530",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBBeziers-1.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-12-17) — IBAN validé ISO 13616 mod-97."
+  },
+  "1f54c2c8-6a45-4aa6-b563-81c20e042a34": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Toulon-La Farlède",
+    "iban": "FR76 1007 1830 0000 0010 0650 066",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Toulon.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+  },
+  "21e8a566-d202-4bd0-a804-b20593d25df4": {
+    "titulaire": "AP – REGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1570 0000 0010 0490 755",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-metz-queleu/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "24722ac0-b4aa-4b11-9012-519fdac57791": {
+    "titulaire": "Régie Comptes Nominatifs",
+    "iban": "FR76 1007 1670 0000 0010 0650 282",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-strasbourg/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); domiciliation TP Strasbourg — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "24b9d19c-442e-4d9b-a60c-ecbd9c988325": {
+    "titulaire": "Régie des comptes nominatifs - Centre de détention d'Uzerche",
+    "iban": "FR76 1007 1190 0000 0010 0107 439",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://derouiche-avocat.com/prison-uzerche/",
+    "verifie_le": "2026-12-29",
+    "notes": "autre site familles (site d'avocat) ; IBAN 27 car., mod-97 = 1 ; un PDF RIB GEPSA existe (familles.gepsa.fr/wp-content/uploads/2022/10/RIB-Uzerche.pdf) mais texte non extractible, non utilisé comme source de l'IBAN — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "2ab56f7a-56fa-4f85-949a-92e3f91fba26": {
+    "titulaire": "Régisseur des comptes nominatifs — Maison d'arrêt de Lyon-Corbas",
+    "iban": "FR76 1007 1690 0000 0010 0461 590",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBCorbas.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-12-06) — IBAN validé ISO 13616 mod-97."
+  },
+  "2b9b99f5-9e7c-4b7e-ac22-b51ee404c6d9": {
+    "titulaire": "REGISSEUR CN LANNEMEZAN",
+    "iban": "FR76 1007 1650 0000 0010 0018 936",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-lannemezan/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "2eab0ef2-8add-4a44-ba44-4ab4d99388b8": {
+    "titulaire": "CP TOULOUSE SEYSSES – AP-Régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1310 0000 0010 0188 078",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-toulouse-seysses/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TP TOULOUSE TG. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "3074df68-62e5-4cfd-8276-45eb9eb34921": {
+    "titulaire": "Maison d’Arrêt de Laval",
+    "iban": "FR76 1007 1530 0000 0010 0036 267",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-laval/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "31160dbc-8be5-495b-a420-8b413822af4a": {
+    "titulaire": "Régisseur des Comptes Nominatifs de la Maison d’Arrêt de Montauban",
+    "iban": "FR76 1007 1820 0000 0010 0015 845",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-montauban/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "326e32ad-f3bd-4b1b-b503-df1b331ca24c": {
+    "titulaire": "Régie des comptes nominatifs - Maison d'arrêt de Périgueux",
+    "iban": "FR76 1007 1240 0000 0010 0022 448",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://derouiche-avocat.com/prison-perigueux/",
+    "verifie_le": "2026-12-29",
+    "notes": "autre site familles (site d'avocat) ; IBAN 27 car., mod-97 = 1 ; source unique, à confirmer auprès de l'établissement — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "3862c08c-7083-4283-8bfe-9eec712ff43a": {
+    "titulaire": "Centre de détention de Montmédy – Régie des comptes nominatifs",
+    "iban": "FR76 1007 1550 0000 0010 0105 207",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-montmedy/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "3b33da6c-3924-4e42-8550-b40427446d13": {
+    "titulaire": "Régie – Centre pénitentiaire de Caen",
+    "iban": "FR76 1007 1140 0000 0010 0041 013",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://etb-avocats.com/prisons/caen/",
+    "verifie_le": "2026-12-29",
+    "notes": "Autre site familles (site d'avocat); IBAN mod-97 valide; IBAN distinct de celui de Caen-Ifs. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "3b92db39-58a1-44d8-8a45-ae4c2543e1a5": {
+    "titulaire": "Régisseur des comptes nominatifs du MA MONTBELIARD",
+    "iban": "FR76 1007 1250 0000 0010 0284 965",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-montbeliard/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "40d06024-3552-42bd-b64e-9496fb4bd82f": {
+    "titulaire": "Régie des comptes nominatifs - Maison centrale de Saint-Martin-de-Ré",
+    "iban": "FR76 1007 1170 0000 0010 0241 811",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://derouiche-avocat.com/prison-saint-martin-de-re/",
+    "verifie_le": "2026-12-29",
+    "notes": "autre site familles (site d'avocat, guide prison) ; IBAN 27 car., mod-97 = 1 vérifié ; source unique, à confirmer auprès de l'établissement avant virement — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
   "418c4a1c-b16c-4066-894a-53a66a35e1b5": {
     "titulaire": "1) Nom du titulaire du compte à créditer : AP-CD Neuvic-Régie des comptes nominatifs",
@@ -29,6 +259,126 @@
     "verifie_le": "2026-12-29",
     "notes": "Source officielle GEPSA (publication 2022-10-03) — IBAN validé ISO 13616 mod-97."
   },
+  "418f1f04-7369-4178-8c69-b679d418bf8f": {
+    "titulaire": "Centre de détention de Bapaume – Régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1620 0000 0010 0195 565",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-bapaume/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "42970d62-dac3-49b6-982b-2e22f13cd39b": {
+    "titulaire": "REGIE – CD/SALON DE PROVENCE",
+    "iban": "FR76 1007 1130 0000 0010 0614 248",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-salon-de-provence/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97 OK — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "44c17cdd-81c7-4b21-b84e-d644d4aec7d1": {
+    "titulaire": "Centre pénitentiaire de Liancourt – AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1600 0000 0010 0281 243",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-liancourt/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "481e0e25-1f0c-4736-bbe2-abb812ebd31e": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de Tours",
+    "iban": "FR76 1007 1370 0000 0010 0032 312",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-tours/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation TP Tours. Mod-97 OK. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "4a0667d5-3e2d-47e5-b22e-5c3ad66d8ff9": {
+    "titulaire": "Centre pénitentiaire Aiton – AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1730 0000 0010 0001 077",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-aiton/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "4b0a907d-f074-4af3-bddc-fefc8928e466": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Alençon-Condé sur Sarthe",
+    "iban": "FR76 1007 1610 0000 0010 0574 315",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Conde.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+  },
+  "4c5faf56-9f1a-4db8-8254-04f65ed05a24": {
+    "titulaire": "Centre pénitentiaire de Perpignan",
+    "iban": "FR76 1007 1660 0000 0010 0744 531",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-perpignan/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); domiciliation TPPERPIGNAN — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "509ccd27-32c9-4414-85ea-d583d2685e6d": {
+    "titulaire": "Régie des comptes nominatifs CD Eysses",
+    "iban": "FR76 1007 1470 0000 0010 0020 246",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-eysses/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Mod-97 OK. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "526f9dee-a9d9-4556-b61d-a2b4a6a828a8": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt d'Ajaccio",
+    "iban": "FR76 1007 1200 0000 0010 0020 659",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-ajaccio/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97 OK; titulaire non indiqué sur la fiche — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "584c816b-76c2-4bce-8723-b0bdd55e8d7a": {
+    "titulaire": "RÉGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1300 0000 0010 0292 997",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-nimes/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "5879f63a-2421-4a47-8a95-ff61e1c98754": {
+    "titulaire": "Régie – Centre pénitentiaire de Lille-Annœullin",
+    "iban": "FR76 1007 1590 0000 0010 1862 405",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://etb-avocats.com/prisons/lille-annoeullin/",
+    "verifie_le": "2026-12-29",
+    "notes": "autre site familles (cabinet d'avocats, fiche prison en clair) ; IBAN 27 car. mod-97 vérifié ; corroboré par geofixe.com/annuaire/hauts-de-france/centre-penitentiaire-de-lille-annoeullin/ avec même IBAN/titulaire ; domiciliation TP Lille selon la source — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "5f16d753-7468-4bd7-8ffd-19241ed6998d": {
+    "titulaire": "Régie – Centre pénitentiaire de Bois d’Arcy",
+    "iban": "FR76 1007 1780 0000 0010 0609 248",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-bois-darcy/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TP VERSAILLES. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
   "64b1d6f2-4b33-426c-a296-f3699c6f4d7c": {
     "titulaire": "Identification du régisseur titulaire du compte :",
     "iban": "FR76 1007 1420 0000 0010 0313 011",
@@ -38,6 +388,326 @@
     "source_url": "https://familles.gepsa.fr/wp-content/uploads/2022/09/RIB-ROANNE.pdf",
     "verifie_le": "2026-12-29",
     "notes": "Source officielle GEPSA (publication 2022-09-20) — IBAN validé ISO 13616 mod-97."
+  },
+  "679ce667-bcc0-45ae-b7fa-7657b090747e": {
+    "titulaire": "Centre Pénitentiaire de Vendin-le-Vieil régie des comptes nominatifs",
+    "iban": "FR76 1007 1620 0000 0010 0260 167",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://edge.sitecorecloud.io/sodexofrance1-sodexocorpsites-prod-e74c/media/Project/Sodexo-Brands/HMP-Websites/Accueil-Famille/PDFs/vendin-le-vieil/livret-accueil-Vendin-le-Vieil-QLCO-27-08-2025-FR.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "livret prestataire Sodexo accueil familles, version 28/08/2025, section transferts d'argent ; IBAN 27 car. mod-97 vérifié ; domiciliation TP Arras selon le livret — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "68cc7b10-3b77-4d36-ab93-83befcc3d7a4": {
+    "titulaire": "REGIE CPT NOMIN MA CHALONS REGIES D AVANCES",
+    "iban": "FR76 1007 1510 0000 0010 0023 102",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-chalons-en-champagne/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "6cacf0bb-3a44-4dce-a9b0-68812b0e8e27": {
+    "titulaire": "Régie des comptes nominatifs — Etablissement Pénitentiaire spécialisé pour Mineurs d'Orvault",
+    "iban": "FR76 1007 1440 0000 0010 0078 826",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/etablissement-penitentiaire-pour-mineurs-epm-orvault/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation TP Nantes. Mod-97 OK. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "6f841610-13cc-4627-ae3a-1cb46b4d79fd": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Maubeuge",
+    "iban": "FR76 1007 1590 0000 0010 1785 872",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/04/RIBMaubeuge.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-04-03) — IBAN validé ISO 13616 mod-97."
+  },
+  "70e5796e-2d3b-4f4e-ad89-b869acaf6edd": {
+    "titulaire": "régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1290 0000 0010 0317 018",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-brest/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "72079935-2dee-46f8-bd8c-410f5496933b": {
+    "titulaire": "REGIE CTES NOMINATIFS 92",
+    "iban": "FR76 1007 1920 0000 0010 0036 856",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-nanterre-hauts-de-seine/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "7234ffed-3a5f-42e0-ab42-a2bc27318b78": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de Bonneville",
+    "iban": "FR76 1007 1740 0000 0010 0014 983",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-bonneville/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Fiche: bénéficiaire = nom du détenu et n° d'écrou uniquement. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "74aa91f2-9f4d-47f4-ad20-c2ea2c133f51": {
+    "titulaire": "MA VILLENEUVE LES MAGUELONE – AP REGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1340 0000 0010 0384 511",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-villeneuve-les-maguelone/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TPMONTPELLIER. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "74b7e5fc-48db-4af0-8997-af53722ede63": {
+    "titulaire": "MA BESANCON _ AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1250 0000 0010 0284 577",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-besancon/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "74da6a20-4e2e-4e04-93ba-29c5cea118ea": {
+    "titulaire": "AP-REGIE CTES NOMINATIFS",
+    "iban": "FR76 1007 1050 0000 0010 0000 734",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://04.demosphere.net/files/docs/48d1e8c44f77d71.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Autre site familles: brochure pour les proches de prisonniers de Gap, janvier 2020 (source ancienne, à reconfirmer auprès de l'établissement); IBAN mod-97 valide. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "757b7a6b-f047-47b6-b60b-a6696ab560ec": {
+    "titulaire": "Régie Comptes Nominatifs Centre Pénitentiaire de Fresnes",
+    "iban": "FR76 1007 1940 0000 0010 0104 729",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-fresnes/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "7cd6788b-158b-4cae-a3ed-512cc9b1b154": {
+    "titulaire": "Maison d'Arrêt de BÉTHUNE Administration Pénitentiaire – Régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1620 0000 0010 0195 468",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-bethune/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); IBAN publié sous forme FR76 10071 62000 000010 0195468, regroupé par 4 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "7d4ed5cc-1bd9-4a3b-a754-b0a2831b5f4a": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de Chambéry",
+    "iban": "FR76 1007 1730 0000 0010 0001 174",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-chambery/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Fiche: demander préalablement un formulaire spécifique à l'établissement. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "7f13920c-f255-460c-b0d1-956efc3469ed": {
+    "titulaire": "CP Moulins-Yzeure – AP Régie comptes nominatifs",
+    "iban": "FR76 1007 1030 0000 0010 0166 922",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://etb-avocats.com/prisons/moulins-yzeure/",
+    "verifie_le": "2026-12-29",
+    "notes": "Autre site familles (site d'avocat, fiche aide aux familles); IBAN mod-97 valide, corroboré par un second site d'avocat reprenant le même IBAN. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "7f360668-f764-4f5b-b90d-31cb49d52fd9": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Châteauroux",
+    "iban": "FR76 1007 1360 0000 0010 0011 713",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Chateauroux.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+  },
+  "8405330a-121a-42c1-89e4-386273a7015a": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Aix-Luynes",
+    "iban": "FR76 1007 1130 0000 0010 0614 442",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Aix.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-27) — IBAN validé ISO 13616 mod-97."
+  },
+  "84ec4da3-e184-4824-8a55-3023e502d052": {
+    "titulaire": "COMPTE DE LA RÉGIE – CP/VARENNES-LE-GRAND",
+    "iban": "FR76 1007 1710 0000 0010 0188 023",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-varennes-le-grand/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); voir anomalies pour la clé RIB publiée — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "882d7ac5-680d-41f0-8aaf-3b33e6391964": {
+    "titulaire": "RÉGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1110 0000 0010 0212 016",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-carcassonne/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "8b1d16d0-3d2c-4253-b0c2-06a54eb02694": {
+    "titulaire": "CENTRE PENITENTIAIRE DU SUD FRANCILIEN – COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1770 0000 0010 0222 765",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-du-sud-francilien-reau/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TPMELUN. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "8b3f6790-6f86-44cf-80b5-d61cbdcd8643": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de Limoges",
+    "iban": "FR76 1007 1870 0000 0010 0022 325",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-limoges/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "8c424f81-1504-4509-b277-aa089954310c": {
+    "titulaire": "Centre pénitentiaire Caen-Ifs",
+    "iban": "FR76 1007 1140 0000 0010 0088 058",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://etb-avocats.com/prisons/caen-ifs/",
+    "verifie_le": "2026-12-29",
+    "notes": "Autre site familles (site d'avocat); IBAN mod-97 valide, corroboré par un second site d'avocat; IBAN distinct de celui de Caen. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "8c7729a5-4354-43c4-8232-d94bd54e2736": {
+    "titulaire": "MAISON D'ARRET DE BORGO",
+    "iban": "FR76 1007 1201 0000 0010 0009 265",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-borgo/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97 OK; guichet 20100 (motif 1007 1201, hors motif 1200 initial) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "8d83ea50-a703-458c-9d2a-09b65abf8ae1": {
+    "titulaire": "Régisseur des Comptes Nominatifs du Centre de Détention de Muret",
+    "iban": "FR76 1007 1310 0000 0010 0187 884",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-muret/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "935f38d8-9cce-420c-b9bf-23add151c6da": {
+    "titulaire": "détenue titulaire d’un compte nominatif",
+    "iban": "FR76 1007 1400 0000 0010 0017 867",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2024/11/RIB-site-internet-1-12-2024_MDM.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2024-11-27) — IBAN validé ISO 13616 mod-97."
+  },
+  "9431a9eb-bb73-431a-b966-002bed6f7048": {
+    "titulaire": "Régie des comptes nominatifs — Etablissement Pénitentiaire spécialisé pour Mineurs de Quiévrechain",
+    "iban": "FR76 1007 1590 0000 0010 1827 291",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/etablissement-penitentiaire-pour-mineurs-epm-de-quievrechain/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "946c38ca-bb02-4c93-aee4-e802d98792fe": {
+    "titulaire": "Régisseur des comptes nominatifs — Maison d'arrêt de Grasse",
+    "iban": "FR76 1007 1060 0000 0010 0560 944",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2018/07/RIBGrasse.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2018-07-23) — IBAN validé ISO 13616 mod-97."
+  },
+  "95e48b6c-676a-4a38-8cd4-a7fbb84bccf2": {
+    "titulaire": "Régisseur des comptes nominatifs MA TARBES",
+    "iban": "FR76 1007 1650 0000 0010 0019 033",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-tarbes/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "961db79e-7749-4c24-b57e-4629d0719744": {
+    "titulaire": "MA GRADIGNAN – REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1330 0000 0010 0102 012",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-bordeaux-gradignan/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "98b97575-6c27-492a-bd96-728c0600b365": {
+    "titulaire": "Centre de détention d’Ecouvres – Régie des comptes nominatifs",
+    "iban": "FR76 1007 1540 0000 0010 1329 215",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-ecouvres/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Fiche orthographiée « Écouvres » sur le site, adresse à Écrouves. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "9b86c4f8-449a-4211-a311-dcc9bd47c809": {
+    "titulaire": "Régie MA Versailles – Comptes nominatifs",
+    "iban": "FR76 1007 1780 0000 0010 0609 442",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://etb-avocats.com/prisons/versailles/",
+    "verifie_le": "2026-12-29",
+    "notes": "Autre site familles (site d'avocat, fiche aide aux familles en clair, domiciliation TP Versailles); IBAN 27 car. mod-97 valide. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "9edde22d-030e-42a5-b9ba-08961a73dbe3": {
+    "titulaire": "Régie des comptes nominatifs de la Maison d'arrêt de Nancy-Maxéville",
+    "iban": "FR76 1007 1540 0000 0010 1350 167",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://derouiche-avocat.com/prison-nancy-maxeville/",
+    "verifie_le": "2026-12-29",
+    "notes": "autre site familles : page d'aide aux familles d'un cabinet d'avocat, IBAN publié en clair pour la régie de cet établissement ; mod-97 vérifié (reste 1, 27 caractères). Source non officielle, à confirmer auprès de l'établissement avant virement. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "9ef708d1-f364-4913-9057-24fb819c470b": {
+    "titulaire": "CP PARIS LA SANTE REGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1750 0000 0010 0073 315",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2026/05/RIB-CP-PLS-2026.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2026-05-20) — IBAN validé ISO 13616 mod-97."
   },
   "a4d9673a-4719-45f2-8417-fddf437d0183": {
     "titulaire": "Titulaire du compte : Régie des comptes nominatifs de la maison d’arrêt de Villepinte",
@@ -59,75 +729,105 @@
     "verifie_le": "2026-12-29",
     "notes": "Source officielle GEPSA (publication 2020-01-21) — IBAN validé ISO 13616 mod-97."
   },
-  "1e695aa1-7dc7-4d95-b1be-efc49229c1d4": {
-    "titulaire": "Régie des comptes nominatifs CP Béziers",
-    "iban": "FR76 1007 1340 0000 0010 0406 530",
+  "ab3e2bd9-52ce-4f7a-9e09-bc4db81d2e6b": {
+    "titulaire": "Régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1380 0000 0010 0054 269",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBBeziers-1.pdf",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-saint-quentin-fallavier/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-12-17) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation TP Grenoble. Mod-97 OK. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "2ab56f7a-56fa-4f85-949a-92e3f91fba26": {
-    "titulaire": "Régisseur des comptes nominatifs — Maison d'arrêt de Lyon-Corbas",
-    "iban": "FR76 1007 1690 0000 0010 0461 590",
+  "ad7b2563-161d-4400-a24b-9089a2bd2872": {
+    "titulaire": "Régie des comptes nominatifs - Maison d'arrêt de Dijon",
+    "iban": "FR76 1007 1210 0000 0010 0405 590",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBCorbas.pdf",
+    "source_url": "https://derouiche-avocat.com/prison-dijon/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-12-06) — IBAN validé ISO 13616 mod-97."
+    "notes": "autre site familles (site d'avocat) ; IBAN 27 car., mod-97 = 1 ; source unique, à confirmer auprès de l'établissement — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "d5fe1c80-017b-46f1-a50e-ad087df07650": {
-    "titulaire": "RÉGIE DES COMPTES NOMINATIFS",
-    "iban": "FR76 1007 1630 0000 0010 0383 295",
-    "bic": "TRPUFRP1",
+  "b023f364-9f18-4c05-976c-491e0e19d07d": {
+    "titulaire": "régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1270 0000 0010 0019 352",
+    "bic": "TRPUFRP1XXX",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBRiom.pdf",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-val-de-reuil/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-12-02) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "db9cd881-3eab-452f-ad8c-b2058954d678": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Longuenesse",
-    "iban": "FR76 1007 1620 0000 0010 0195 662",
-    "bic": "TRPUFRP1",
+  "b072760f-24ef-4c53-aa5e-687aa371fa2c": {
+    "titulaire": "MA FLEURY MEROGIS – AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1910 0000 0010 0207 929",
+    "bic": "TRPUFRP1XXX",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/10/RIBLonguenesse.pdf",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-fleury-merogis/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-10-24) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "cde6dca6-2ccc-4bba-8470-34fd29ea7d15": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire du Havre",
-    "iban": "FR76 1007 1760 0000 0010 0007 875",
+  "b1525857-9985-4646-ab25-6c936b273eb4": {
+    "titulaire": "Régie des comptes nominatifs de la Maison d'arrêt d'Epinal",
+    "iban": "FR76 1007 1880 0000 0010 0240 125",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBLeHavre-1.pdf",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-epinal/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-08-14) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); fiche écrit « BAN » au lieu d'IBAN; mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "da4b7bc8-2208-4c93-b35d-d1f5ce3f7c09": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Poitiers-Vivonne",
-    "iban": "FR76 1007 1860 0000 0010 0303 202",
+  "b42490f9-c3e1-434f-a24c-eeb416ddc781": {
+    "titulaire": "Centre Pénitentiaire de Beauvais – RÉGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1600 0000 0010 0282 116",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBPoitiers.pdf",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-beauvais/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-08-14) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "fd50c448-9df0-47a4-a277-536af9e75a99": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire du Mans-Les-Croisettes",
-    "iban": "FR76 1007 1720 0000 0010 0062 831",
+  "b75c35cb-a03b-43df-8b01-3b233db0f72a": {
+    "titulaire": "CP MEAUX CHAUCONIN AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1770 0000 0010 0191 143",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBLeMans.pdf",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-meaux-chauconin-neufmontiers/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-08-08) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TPMELUN. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "b9383435-ab71-4d9c-a4e2-3ab458d51128": {
+    "titulaire": "AP – Régie comptes nominatifs CP Marseille",
+    "iban": "FR76 1007 1130 0000 0010 0614 345",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://etb-avocats.com/prisons/marseille-baumettes/",
+    "verifie_le": "2026-12-29",
+    "notes": "Autre site familles (site d'avocat); aucun livret GEPSA/Idex trouvé pour Marseille; IBAN mod-97 valide, même IBAN publié dès 2015 par un autre site d'avocat. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "baab383f-81e2-4594-b18d-49f7f31bad1b": {
+    "titulaire": "Centre pénitentiaire Valence – AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1260 0000 0010 0029 890",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-valence/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TPVALENCE. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "c09c94f3-35c3-48dc-8d02-b6637994dc39": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt d'Arras",
+    "iban": "FR76 1007 1620 0000 0010 0195 371",
+    "bic": "BDFEFRPPXXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-arras/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); domiciliation TPARRAS; permis de visite obligatoire pour envoyer de l'argent — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
   "c0a40801-2090-4444-be47-bd8800c62ab3": {
     "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Rennes",
@@ -139,25 +839,105 @@
     "verifie_le": "2026-12-29",
     "notes": "Source officielle GEPSA (publication 2019-07-07) — IBAN validé ISO 13616 mod-97."
   },
-  "6f841610-13cc-4627-ae3a-1cb46b4d79fd": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Maubeuge",
-    "iban": "FR76 1007 1590 0000 0010 1785 872",
+  "c23fb4d8-49cd-49b9-8237-3f76d809eed1": {
+    "titulaire": "Régisseur des comptes nominatifs du MA/RODEZ",
+    "iban": "FR76 1007 1120 0000 0010 0014 850",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/04/RIBMaubeuge.pdf",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-rodez/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2019-04-03) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "946c38ca-bb02-4c93-aee4-e802d98792fe": {
-    "titulaire": "Régisseur des comptes nominatifs — Maison d'arrêt de Grasse",
-    "iban": "FR76 1007 1060 0000 0010 0560 944",
+  "c2d14c43-9ec7-430c-b5e9-4a11a68b6347": {
+    "titulaire": "Centre pénitentiaire Laon – AP REGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1020 0000 0010 0309 186",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-laon/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "c31bb9ca-5ce9-4897-8cf0-e9c57c4a99d2": {
+    "titulaire": "TRESOR PUBLIC Maison d’Arrêt",
+    "iban": "FR76 1007 1490 0000 0010 0041 559",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2018/07/RIBGrasse.pdf",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-angers/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2018-07-23) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "c340a88a-7c30-4a73-96b5-135e782e15d6": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de Saint-Brieuc",
+    "iban": "FR76 1007 1220 0000 0010 0150 030",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-saint-brieuc/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97 OK; titulaire non nommé sur la fiche (régisseur des comptes nominatifs) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "c4311bc2-48e6-41f9-866e-c83eac99446d": {
+    "titulaire": "Régie des comptes Nominatif – CP NANTES",
+    "iban": "FR76 1007 1440 0000 0010 0067 186",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-nantes/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation TP Nantes. Mod-97 OK. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "c5ccfcb4-acfb-4f8a-b72e-53701e4cc531": {
+    "titulaire": "Centre de détention d'Oermingen – AP Régie des comptes nominatifs",
+    "iban": "FR76 1007 1670 0000 0010 0650 476",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-oermingen/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "c6e55347-8bf6-413d-9151-1a69ecc7ba8c": {
+    "titulaire": "Régisseur des comptes nominatifs de la MA/DRAGUIGNAN (RCN)",
+    "iban": "FR76 1007 1830 0000 0010 1756 642",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-draguignan/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Motif 31 caractères max: nom, prénom, n° d'écrou. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "c8c44120-80d1-4734-bec6-7ff3c78f58eb": {
+    "titulaire": "MA AUXERRE AP REGIE CTES N",
+    "iban": "FR76 1007 1890 0000 0010 0170 611",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-auxerre/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "cdd2ed08-68c8-4d96-8eab-a514f720f276": {
+    "titulaire": "Régie – Centre pénitentiaire de Lille-Loos-Sequedin",
+    "iban": "FR76 1007 1590 0000 0010 1828 455",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-lille-loos-sequedin/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "cde6dca6-2ccc-4bba-8470-34fd29ea7d15": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire du Havre",
+    "iban": "FR76 1007 1760 0000 0010 0007 875",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBLeHavre-1.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-08-14) — IBAN validé ISO 13616 mod-97."
   },
   "ced89c7a-8cf1-493d-8be9-0abfe609655e": {
     "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Orléans-Saran",
@@ -169,25 +949,65 @@
     "verifie_le": "2026-12-29",
     "notes": "Source officielle GEPSA (publication 2018-03-20) — IBAN validé ISO 13616 mod-97."
   },
-  "1f54c2c8-6a45-4aa6-b563-81c20e042a34": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Toulon-La Farlède",
-    "iban": "FR76 1007 1830 0000 0010 0650 066",
+  "cf78abe2-f191-40d3-9635-d6c452525af4": {
+    "titulaire": "Régisseur des comptes nominatifs du CP/AVIGNON-LE PONTET",
+    "iban": "FR76 1007 1840 0000 0010 0249 297",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Toulon.pdf",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-avignon-le-pontet/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "4b0a907d-f074-4af3-bddc-fefc8928e466": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Alençon-Condé sur Sarthe",
-    "iban": "FR76 1007 1610 0000 0010 0574 315",
+  "d5fe1c80-017b-46f1-a50e-ad087df07650": {
+    "titulaire": "RÉGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1630 0000 0010 0383 295",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Conde.pdf",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBRiom.pdf",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+    "notes": "Source officielle GEPSA (publication 2019-12-02) — IBAN validé ISO 13616 mod-97."
+  },
+  "da4b7bc8-2208-4c93-b35d-d1f5ce3f7c09": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Poitiers-Vivonne",
+    "iban": "FR76 1007 1860 0000 0010 0303 202",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBPoitiers.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-08-14) — IBAN validé ISO 13616 mod-97."
+  },
+  "db9cd881-3eab-452f-ad8c-b2058954d678": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Longuenesse",
+    "iban": "FR76 1007 1620 0000 0010 0195 662",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/10/RIBLonguenesse.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-10-24) — IBAN validé ISO 13616 mod-97."
+  },
+  "e07ef841-e635-49eb-aaac-7a455bbe1919": {
+    "titulaire": "AP – REGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1680 0000 0010 0627 134",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-mulhouse-lutterbach/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); virements automatiques non acceptés — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "e095ba22-45c2-4b14-9093-59436957ef27": {
+    "titulaire": "CDN MELUN AP regie des comptes nominatifs",
+    "iban": "FR76 1007 1770 0000 0010 0191 337",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-melun/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm). Domiciliation: TRESOR PUBLIC de MELUN. — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
   "e18ff26c-4172-40e4-8a0a-ccaa66f4f250": {
     "titulaire": "Régisseur des comptes nominatifs — Centre de détention de Châteaudun",
@@ -199,24 +1019,84 @@
     "verifie_le": "2026-12-29",
     "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
   },
-  "7f360668-f764-4f5b-b90d-31cb49d52fd9": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Châteauroux",
-    "iban": "FR76 1007 1360 0000 0010 0011 713",
+  "ecd6ecff-0b9e-47f0-8eaf-a1dc208e5d3b": {
+    "titulaire": "Régie des comptes nominatifs — Maison d'arrêt de Nice",
+    "iban": "FR76 1007 1060 0000 0010 0560 750",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Chateauroux.pdf",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-nice/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
   },
-  "8405330a-121a-42c1-89e4-386273a7015a": {
-    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Aix-Luynes",
-    "iban": "FR76 1007 1130 0000 0010 0614 442",
+  "eefbe398-8ff9-4e41-b68a-717451097cbb": {
+    "titulaire": "établissement pénitentiaire – Maison d’Arrêt de Valenciennes, Administration pénitentiaire-régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1590 0000 0010 1785 969",
+    "bic": "TRPUFRP1XXX",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-valenciennes/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "f1e96136-336a-440f-bdab-cf0ef1511ad2": {
+    "titulaire": "CD MAUZAC REGIE CN",
+    "iban": "FR76 1007 1240 0000 0010 0022 642",
     "bic": "TRPUFRP1",
     "banque": "Trésor Public",
     "reference_virement": "NOM PRÉNOM - N° ÉCROU",
-    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Aix.pdf",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-mauzac/",
     "verifie_le": "2026-12-29",
-    "notes": "Source officielle GEPSA (publication 2017-12-27) — IBAN validé ISO 13616 mod-97."
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97 OK — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "f339f1ab-363b-43f5-9c1a-ebd2d4f1e14b": {
+    "titulaire": "CD JOUX LA VILLE – Régisseur des comptes nominatifs",
+    "iban": "FR76 1007 1890 0000 0010 0170 514",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-joux-la-ville/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm); mod-97=1 — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "f6fd621b-d4ec-4872-a5ad-939ed602d8e7": {
+    "titulaire": "RÉGIE COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1090 0000 0010 0002 426",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-foix/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "f8aebe5a-2bee-4ce9-8fd3-612b3dc614eb": {
+    "titulaire": "MAISON D’ARRET DOUAI",
+    "iban": "FR76 1007 1590 0000 0010 1785 387",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-douai/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "fad0ae84-5c8c-4aaf-9ce9-0c1a2d176347": {
+    "titulaire": "Régisseur compte nominatif Lorient",
+    "iban": "FR76 1007 1560 0000 0010 0200 884",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-lorient-ploemeur/",
+    "verifie_le": "2026-12-29",
+    "notes": "RIB relevé sur annuaire-prisons.fr (validé par Elonm) — Contrôle recommandé auprès de la régie des comptes nominatifs avant tout virement."
+  },
+  "fd50c448-9df0-47a4-a277-536af9e75a99": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire du Mans-Les-Croisettes",
+    "iban": "FR76 1007 1720 0000 0010 0062 831",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBLeMans.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-08-08) — IBAN validé ISO 13616 mod-97."
   }
 }

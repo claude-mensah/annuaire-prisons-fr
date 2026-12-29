@@ -309,7 +309,51 @@ export function EstablishmentDetail({
                   </p>
                 </div>
               )}
+
+              {/* Parloir dédié (si disponible) */}
+              {est.parloir_telephone && (
+                <div className="rounded-lg border border-tealaccent/25 bg-tealaccent/[0.04] p-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-semibold uppercase tracking-wide text-tealaccent">
+                      Tél. parloir / RDV
+                    </span>
+                    <CopyButton text={est.parloir_telephone} />
+                  </div>
+                  <p className="mt-1 text-xs sm:text-sm font-semibold text-ink">
+                    {est.parloir_telephone}
+                  </p>
+                </div>
+              )}
             </div>
+
+            {(est.parloir_horaires || est.spip || est.chef_etablissement) && (
+              <div className="grid gap-2.5 sm:grid-cols-2">
+                {est.parloir_horaires && (
+                  <div className="rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-700">
+                    <span className="block text-[10px] font-bold uppercase tracking-wide text-slate-500">
+                      Horaires parloirs (à confirmer)
+                    </span>
+                    <p className="mt-1 leading-snug">{est.parloir_horaires}</p>
+                  </div>
+                )}
+                {est.spip && (
+                  <div className="rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-700">
+                    <span className="block text-[10px] font-bold uppercase tracking-wide text-slate-500">
+                      SPIP rattaché
+                    </span>
+                    <p className="mt-1 leading-snug">{est.spip}</p>
+                  </div>
+                )}
+                {est.chef_etablissement && (
+                  <div className="rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-700 sm:col-span-2">
+                    <span className="block text-[10px] font-bold uppercase tracking-wide text-slate-500">
+                      Direction
+                    </span>
+                    <p className="mt-1 leading-snug">{est.chef_etablissement}</p>
+                  </div>
+                )}
+              </div>
+            )}
 
             {/* Bloc compact DISP */}
             {est.disp_nom && (
@@ -447,6 +491,13 @@ export function EstablishmentDetail({
                   )}
                 </dl>
 
+                <div className="mt-3 rounded-lg border border-amber-200 bg-amber-50/90 px-3 py-2 text-[11px] leading-snug text-amber-900">
+                  <strong className="font-semibold">Contrôle obligatoire auprès de la régie :</strong>{' '}
+                  avant tout virement, vérifiez l&apos;IBAN et le libellé directement auprès de la régie des
+                  comptes nominatifs de l&apos;établissement (les coordonnées peuvent changer après un
+                  transfert ou une mise à jour interne).
+                </div>
+
                 <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
                   <a
                     href={est.rib.source_url}
@@ -454,10 +505,10 @@ export function EstablishmentDetail({
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-tealaccent font-medium hover:underline"
                   >
-                    <span>Source de vérification</span>
+                    <span>Source</span>
                     <ExternalLink className="h-3 w-3" />
                   </a>
-                  {est.rib.notes && <span>{est.rib.notes}</span>}
+                  {est.rib.notes && <span className="text-right">{est.rib.notes}</span>}
                 </div>
               </div>
             ) : (
@@ -466,15 +517,15 @@ export function EstablishmentDetail({
                   <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
                   <div>
                     <h3 className="text-sm font-bold text-ink">
-                      RIB non encore vérifié en open data — comment l&apos;obtenir sans erreur
+                      RIB à obtenir et contrôler auprès de la régie des comptes nominatifs
                     </h3>
                     <ul className="mt-2 space-y-1 text-xs text-slate-700">
-                      <li>1. Demander à votre proche via courrier ou téléphone.</li>
+                      <li>1. Demander le RIB officiel à votre proche (courrier ou téléphone).</li>
                       <li>
-                        2. Appeler le standard de l&apos;établissement
+                        2. Contacter la régie via le standard de l&apos;établissement
                         {est.telephone ? ` (${est.telephone})` : ''}.
                       </li>
-                      <li>3. Consulter le livret d&apos;accueil officiel remis à l&apos;arrivée.</li>
+                      <li>3. Vérifier le livret d&apos;accueil officiel remis à l&apos;arrivée.</li>
                     </ul>
                     <a
                       href={buildRibIssueUrl(est.nom, est.id, est.commune)}

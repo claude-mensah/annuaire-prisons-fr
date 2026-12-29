@@ -1,0 +1,332 @@
+{
+  "0d5cfb98-3e36-4498-b12e-178d5bd0d3b4": {
+    "parloir_telephone": "05 55 26 63 62",
+    "parloir_horaires": "Lundi, mardi, mercredi et vendredi après-midi 13h30-16h30 (45 min)",
+    "spip": "SPIP Corrèze / SPIP de Tulle, 4 impasse Borély, 19000 Tulle; milieu fermé 05 55 20 09 08",
+    "telephone_fallback": "05 55 26 63 70",
+    "adresse_fallback": "Maison d'arrêt, 26 rue Souham prolongée, 19005 TULLE CEDEX",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-tulle/"
+  },
+  "0f9ee827-b3aa-497c-8ec2-2deee47ceec6": {
+    "parloir_telephone": "04 76 73 58 85",
+    "parloir_horaires": "Mar-sam, créneau selon étage, 50 min; réservation en ligne ou bornes ARLA",
+    "spip": "SPIP de l'Isère, 84 rue des Alliés, 38100 Grenoble",
+    "telephone_fallback": "04 76 73 29 50",
+    "adresse_fallback": "Maison d'arrêt de Grenoble-Varces, Le petit Rochefort, 38760 Varces-Allières-et-Risset",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-grenoble-varces/"
+  },
+  "125a6b69-2772-4926-99c0-80887c5a04a1": {
+    "parloir_telephone": "0800 004 195",
+    "parloir_horaires": "Samedi, dimanche et jours fériés; matin 8h10/8h30/9h30/9h50, après-midi 13h30/13h50/14h50/15h10/16h10/16h30 (1 h)",
+    "spip": "SPIP de Marseille (rattachement indiqué; téléphone SPIP de la fiche non repris, voir anomalies)",
+    "telephone_fallback": "04 90 99 10 00",
+    "adresse_fallback": "Centre de détention de Tarascon, Quartier Radoubs, 13150 TARASCON",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-tarascon/"
+  },
+  "1c59e481-9b0f-47e8-8ec6-978bd61d1526": {
+    "parloir_telephone": "02 51 24 17 09",
+    "parloir_horaires": "Lundi, mercredi et vendredi 8h-10h; samedi matin sur justificatif",
+    "spip": "Antenne SPIP de la Vendée, 135 Boulevard d'Angleterre, 85000 La Roche-sur-Yon; milieu fermé 02 51 37 08 08",
+    "chef_etablissement": "M. Franck Aupiais (directeur, selon fiche)",
+    "telephone_fallback": "02 51 24 17 00",
+    "adresse_fallback": "Maison d'arrêt, 20 boulevard d'Angleterre, 85016 LA ROCHE-SUR-YON CEDEX",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-la-roche-sur-yon/"
+  },
+  "2b9b99f5-9e7c-4b7e-ac22-b51ee404c6d9": {
+    "parloir_telephone": "05 62 50 13 20 (touche 3)",
+    "parloir_horaires": "Mardi au dimanche; semaine dès 8h15, week-end dès 8h30, après-midi 14h30-17h30 (75-90 min)",
+    "spip": "SPIP de Lannemezan (milieu fermé), 05 62 50 13 32 / 05 62 50 13 35",
+    "chef_etablissement": "Julie BOISSINOT",
+    "telephone_fallback": "05 62 50 13 20",
+    "adresse_fallback": "Centre pénitentiaire, rue des Saligues, 65300 Lannemezan",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-lannemezan/"
+  },
+  "2eab0ef2-8add-4a44-ba44-4ab4d99388b8": {
+    "parloir_telephone": "0805 050 053",
+    "parloir_horaires": "Mercredi-samedi (horaires selon catégorie de détenus).",
+    "spip": "SPIP Haute-Garonne, 109 Avenue Lespinet, 31400 TOULOUSE Cedex; CPIP milieu fermé 06 03 56 10 55",
+    "telephone_fallback": "05 61 56 68 68",
+    "adresse_fallback": "CENTRE PÉNITENTIAIRE DE TOULOUSE SEYSSES, rue Danielle Cazanova – ZA SEGLA, 31603 MURET CEDEX",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-toulouse-seysses/"
+  },
+  "3862c08c-7083-4283-8bfe-9eec712ff43a": {
+    "parloir_telephone": "03 29 80 19 74 (lundi, mardi et mercredi de 14h à 18h)",
+    "parloir_horaires": "Week-ends et jours fériés : 9h00-10h15, 10h30-11h45, 14h00-15h15, 15h30-16h45",
+    "spip": "SPIP de la Meuse, antenne Bar-le-Duc, 03 29 79 95 18 (milieu fermé)",
+    "telephone_fallback": "03 29 80 17 37",
+    "adresse_fallback": "Centre de détention de Montmédy, 18 rue du Commandant Ménard, 55600 MONTMEDY",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-montmedy/"
+  },
+  "418f1f04-7369-4178-8c69-b679d418bf8f": {
+    "parloir_telephone": "0805 050 036",
+    "parloir_horaires": "Samedi-dimanche 8h-9h et 10h-11h; vendredi-samedi-dimanche 14h-15h et 16h-17h",
+    "spip": "SPIP du Pas-de-Calais, Antenne Bapaume, chemin des Anzacs, 62451 BAPAUME CEDEX, 03 21 60 10 09",
+    "telephone_fallback": "03 21 60 10 10",
+    "adresse_fallback": "Centre de détention de Bapaume, 30 chemin des Anzacs, 62451 BAPAUME CEDEX",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-bapaume/"
+  },
+  "42970d62-dac3-49b6-982b-2e22f13cd39b": {
+    "parloir_telephone": "0800 008 190",
+    "parloir_horaires": "Samedi, dimanche et jours fériés; 8h05-9h05, 9h10-10h10, 10h15-11h15, 14h00-15h00, 15h05-16h05, 16h10-17h10",
+    "spip": "SPIP d'Aix-en-Provence",
+    "telephone_fallback": "04 90 44 61 00",
+    "adresse_fallback": "Centre de détention de Salon-de-Provence, Route Nationale 113, 13300 Salon-de-Provence",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-salon-de-provence/"
+  },
+  "44c17cdd-81c7-4b21-b84e-d644d4aec7d1": {
+    "parloir_telephone": "0805 050 038",
+    "spip": "SPIP de l’Oise, 4 rue Saint-Paul, 60000 Beauvais",
+    "telephone_fallback": "03 44 28 82 10",
+    "adresse_fallback": "Centre pénitentiaire, 1 rue Robert Badinter, 60140 Liancourt",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-liancourt/"
+  },
+  "481e0e25-1f0c-4736-bbe2-abb812ebd31e": {
+    "parloir_telephone": "02 47 60 12 85",
+    "parloir_horaires": "Prévenus lun/mer/ven, condamnés mar/sam; convocations 13h30-15h30 (+16h10 condamnés), 40 min",
+    "spip": "SPIP d'Indre-et-Loire, 2 rue Albert-Dennery, BP 2603, 37026 Tours Cedex, 02 47 31 15 60",
+    "chef_etablissement": "Grégory Davaine",
+    "telephone_fallback": "02 47 60 12 80",
+    "adresse_fallback": "Maison d'arrêt de Tours, 20 rue Henri Martin, BP 3413, 37034 Tours Cedex 1",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-tours/"
+  },
+  "4a0667d5-3e2d-47e5-b22e-5c3ad66d8ff9": {
+    "parloir_telephone": "0805 050 045",
+    "parloir_horaires": "Mercredi au samedi, matin ou après-midi selon quartier (MA 45 min, CD 1 h)",
+    "spip": "SPIP de la Savoie, 242 rue Jules Bocquin, 73000 Chambéry; milieu fermé Aiton: 04 79 26 52 74",
+    "telephone_fallback": "04 79 36 27 08",
+    "adresse_fallback": "Centre pénitentiaire Aiton, BP02, 73221 AIGUEBELLE CEDEX",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-aiton/"
+  },
+  "4c5faf56-9f1a-4db8-8254-04f65ed05a24": {
+    "parloir_telephone": "04 68 68 37 00",
+    "parloir_horaires": "Mardi au samedi (horaires selon quartier/statut, arrivées 7h30/8h30 ou 12h30/13h30)",
+    "spip": "SPIP des Pyrénées-Orientales, 558 rue Pierre-Pascal Fauvelle, 66000 Perpignan, 04 68 68 37 26",
+    "chef_etablissement": "Séverine Godefroid",
+    "telephone_fallback": "04 68 68 37 37",
+    "adresse_fallback": "Centre pénitentiaire de Perpignan, Chemin de Mailloles, 66000 Perpignan",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-perpignan/"
+  },
+  "509ccd27-32c9-4414-85ea-d583d2685e6d": {
+    "parloir_telephone": "05 53 36 22 21",
+    "parloir_horaires": "Week-end et jours fériés: 8h15-9h45, 10h-11h30, 13h45-15h15, 15h30-17h; 1h30",
+    "spip": "Antenne d'Eysses du SPIP, rue des Martyrs de la Résistance, 47307 Villeneuve-sur-Lot Cedex, 05 53 36 39 58",
+    "chef_etablissement": "Stéphanie Touret",
+    "telephone_fallback": "05 53 36 22 22",
+    "adresse_fallback": "Centre de détention, 1 rue Pierre Doize, 47300 Villeneuve-sur-Lot",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-eysses/"
+  },
+  "526f9dee-a9d9-4556-b61d-a2b4a6a828a8": {
+    "parloir_telephone": "04 95 20 98 57",
+    "parloir_horaires": "Lundi, mardi, mercredi et vendredi; tours 9h10-9h55, 10h05-10h50, 11h00-11h45, 13h10-13h55, 14h05-14h50, 15h00-15h45, 15h55-16h40 (45 min)",
+    "spip": "Antenne d'Ajaccio du SPIP de Corse; 04 95 10 70 17",
+    "telephone_fallback": "04 95 23 78 00",
+    "adresse_fallback": "Maison d'arrêt, 9 Boulevard Masseria, 20000 Ajaccio",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-ajaccio/"
+  },
+  "584c816b-76c2-4bce-8723-b0bdd55e8d7a": {
+    "parloir_telephone": "04 66 27 44 58 (lundi-vendredi 9h-12h, 1er parloir)",
+    "parloir_horaires": "Mardi et jeudi 13h00, 14h15, 15h15; samedi 8h15, 9h15, 13h00, 14h15, 15h15.",
+    "spip": "SPIP Gard-Lozère, Immeuble AXIOME, 150 rue Louis Landi, CS 18200, 30021 NIMES Cedex; milieu fermé 04 66 02 12 50 puis 2",
+    "telephone_fallback": "04 66 02 12 50",
+    "adresse_fallback": "Maison d'arrêt de Nîmes, 131 chemin Haut de Grézan, 30002 NIMES Cedex 6",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-nimes/"
+  },
+  "6cacf0bb-3a44-4dce-a9b0-68812b0e8e27": {
+    "parloir_telephone": "02 40 16 81 45",
+    "parloir_horaires": "Mer 14h-18h, sam/dim 9h-12h et 14h-18h, 45 min",
+    "telephone_fallback": "02 40 16 81 00",
+    "adresse_fallback": "EPM d'Orvault, Avenue de la Jalière, 44700 Orvault",
+    "source_url": "https://annuaire-prisons.fr/etablissement-penitentiaire-pour-mineurs-epm-orvault/"
+  },
+  "7234ffed-3a5f-42e0-ab42-a2bc27318b78": {
+    "parloir_telephone": "04 50 97 15 23",
+    "parloir_horaires": "Mardi au samedi; matin 9h et 10h20, après-midi 13h30, 15h et 16h30 (selon quartier)",
+    "spip": "SPIP de la Haute-Savoie, 2 avenue de Brogny, BP 169, 74005 ANNECY Cedex",
+    "telephone_fallback": "04 50 25 70 28",
+    "adresse_fallback": "Maison d'arrêt, Bois-Jolivet, 171 avenue Mozart, 74130 Bonneville",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-bonneville/"
+  },
+  "74aa91f2-9f4d-47f4-ad20-c2ea2c133f51": {
+    "parloir_telephone": "0805 050 056",
+    "telephone_fallback": "04 67 07 80 00",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-villeneuve-les-maguelone/"
+  },
+  "757b7a6b-f047-47b6-b60b-a6696ab560ec": {
+    "parloir_telephone": "01 88 28 31 31",
+    "parloir_horaires": "Lun-ven 14h00-14h45 et 15h30-16h15; sam matin prévenus 9h00-9h30 et 10h30-11h00, après-midi condamnés 13h30-14h00 et 14h30-15h00; RDV tél lun-ven 8h30-11h30 et 13h30-16h00",
+    "spip": "SPIP du Val-de-Marne, Immeuble le METROSCOP, 70 rue Sébastien Erard, 94000 Créteil; milieu fermé 01 88 28 61 94",
+    "telephone_fallback": "01 88 28 60 00 / 01 88 28 63 42",
+    "adresse_fallback": "Maison d'arrêt de Fresnes, Allée des Thuyas, 94261 Fresnes Cedex",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-fresnes/"
+  },
+  "84ec4da3-e184-4824-8a55-3023e502d052": {
+    "parloir_telephone": "0805 050 044",
+    "parloir_horaires": "MA/mineurs/semi-liberté: lundi-mardi 8h30/9h30/10h30 et 13h30/14h30/15h30, mercredi matin; CD: mercredi après-midi, jeudi, vendredi après-midi (60 min)",
+    "spip": "SPIP Chalon-sur-Saône (milieu fermé)",
+    "chef_etablissement": "Élodie Bonavita",
+    "telephone_fallback": "03 85 44 16 44",
+    "adresse_fallback": "Centre pénitentiaire, route de la Ferté, 71240 Varennes-le-Grand",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-varennes-le-grand/"
+  },
+  "8b1d16d0-3d2c-4253-b0c2-06a54eb02694": {
+    "parloir_telephone": "0825 881 421",
+    "parloir_horaires": "Mercredi, samedi, dimanche et jours fériés, créneaux d'1 h selon quartier (8h15-17h15 ou 8h45-17h45)",
+    "spip": "SPIP de Réau / SPIP de Seine-et-Marne, Le Plessis Picard, 77558 MOISSY CRAMAYEL CEDEX",
+    "chef_etablissement": "M. Olivier Pipino (directeur, selon fiche)",
+    "telephone_fallback": "01 72 62 60 00",
+    "adresse_fallback": "Centre pénitentiaire Sud-Francilien Réau, Le Plessis Picard, 77550 REAU",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-du-sud-francilien-reau/"
+  },
+  "8c7729a5-4354-43c4-8232-d94bd54e2736": {
+    "parloir_telephone": "04 95 38 35 08",
+    "parloir_horaires": "Quartier maison d'arrêt: mardi, mercredi, vendredi 8h45-16h15 et samedi matin; quartier centre de détention: jeudi 8h45-16h15 et samedi après-midi",
+    "spip": "SPIP de la Haute-Corse / SPIP de Bastia; 04 95 34 87 00",
+    "telephone_fallback": "04 95 36 05 00",
+    "adresse_fallback": "Centre pénitentiaire de Borgo, ROUTE DE CANAVAGGIO, CS 00032, 20290 BORGO",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-borgo/"
+  },
+  "8d83ea50-a703-458c-9d2a-09b65abf8ae1": {
+    "adresse_fallback": "Centre de détention de Muret, route de Seysses, 31605 MURET CEDEX",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-muret/"
+  },
+  "961db79e-7749-4c24-b57e-4629d0719744": {
+    "parloir_telephone": "05 56 89 47 30 ou 05 35 38 50 20",
+    "parloir_horaires": "Selon bâtiment/quartier, mardi-samedi (bât. A) et mercredi/samedi/dimanche (bât. B et SAS); sessions de 45 min.",
+    "spip": "SPIP de Gironde, 37 rue du Général de Larminat, 33000 Bordeaux",
+    "chef_etablissement": "M. Arnaud Moumaneix",
+    "telephone_fallback": "05 40 45 29 00",
+    "adresse_fallback": "Centre pénitentiaire de Bordeaux Gradignan, 36 rue du Bourdillat, 33170 Gradignan",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-bordeaux-gradignan/"
+  },
+  "98b97575-6c27-492a-bd96-728c0600b365": {
+    "adresse_fallback": "Centre de détention d’Ecrouves, 323 route de Pagney, 54200 ECROUVES",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-ecouvres/"
+  },
+  "ab3e2bd9-52ce-4f7a-9e09-bc4db81d2e6b": {
+    "parloir_telephone": "0805 801 102",
+    "parloir_horaires": "Mar-sam, tours matin/après-midi selon jour, 45 min",
+    "spip": "SPIP de l'Isère, 84 rue des Alliés, 38100 Grenoble (milieu fermé: SPIP de Vienne)",
+    "telephone_fallback": "04 74 95 95 10",
+    "adresse_fallback": "Centre pénitentiaire, Lieu dit le Biais, Rue de la Ronta, 38070 Saint-Quentin-Fallavier",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-saint-quentin-fallavier/"
+  },
+  "b023f364-9f18-4c05-976c-491e0e19d07d": {
+    "parloir_telephone": "02 32 63 37 85",
+    "parloir_horaires": "Samedi, dimanche et jours fériés: 9h-11h, 13h30-15h30, 16h15-18h15 (sessions de 2h).",
+    "spip": "Antenne Val-de-Reuil du SPIP de l'Eure, Chaussée de l'Andelle, 27107 VAL DE REUIL CEDEX; 02 32 63 37 76",
+    "telephone_fallback": "02 32 63 37 40",
+    "adresse_fallback": "Centre de détention, Chaussée de l'Andelle, 27107 VAL DE REUIL CEDEX",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-val-de-reuil/"
+  },
+  "b072760f-24ef-4c53-aa5e-687aa371fa2c": {
+    "parloir_telephone": "0820 320 786 (MAH); 01 69 72 30 42 (mineurs); 01 72 49 90 10 (familles)",
+    "parloir_horaires": "Selon bâtiment D1-D4, lundi-samedi, créneaux matin/après-midi (détail sur fiche); 30 min, 3 max/semaine",
+    "spip": "SPIP de l'Essonne, antenne Fleury-Mérogis, 7 avenue des peupliers, 91705 Sainte-Geneviève-des-Bois Cedex; 01 69 72 35 00",
+    "telephone_fallback": "01 69 72 30 00",
+    "adresse_fallback": "Maison d'arrêt, 7 avenue des peupliers, 91700 FLEURY MEROGIS",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-fleury-merogis/"
+  },
+  "b1525857-9985-4646-ab25-6c936b273eb4": {
+    "parloir_telephone": "03 29 31 31 37",
+    "spip": "SPIP des Vosges, 43 A rue de la Chipotte, 88000 Épinal; milieu fermé 03 54 59 18 70",
+    "telephone_fallback": "03 29 31 25 24",
+    "adresse_fallback": "13 rue Villars, 88021 EPINAL CEDEX",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-epinal/"
+  },
+  "b42490f9-c3e1-434f-a24c-eeb416ddc781": {
+    "parloir_telephone": "0805 200 438 ou 03 64 06 19 38 (mardi au vendredi 9h30-16h30)",
+    "parloir_horaires": "Mardi, mercredi, vendredi et samedi, horaires selon bâtiment (MAH1/2/3/QA), parloir 1h ; fermé lundi et jeudi",
+    "spip": "SPIP de l’Oise, 4 rue Saint Paul, 60000 Beauvais ; SPIP milieu fermé 03 64 19 80 84",
+    "telephone_fallback": "03 64 19 80 44",
+    "adresse_fallback": "Centre pénitentiaire, route départementale 93, 200 rue de Pontoise BP 698, 60000 BEAUVAIS",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-beauvais/"
+  },
+  "baab383f-81e2-4594-b18d-49f7f31bad1b": {
+    "parloir_telephone": "0805 200 439 (1er parloir, lundi-mercredi 9h-13h)",
+    "parloir_horaires": "Quartier maison d'arrêt: mercredi-samedi, parloirs 8h45, 10h15, 13h50, 15h10, 16h30. Quartier maison centrale: samedi-dimanche 8h30, 10h30, 13h30, 16h00.",
+    "spip": "SPIP de la Drôme, 50 rue Denis Papin, 26000 Valence; milieu fermé 04 75 82 16 00",
+    "telephone_fallback": "04 26 52 61 00",
+    "adresse_fallback": "Centre pénitentiaire, Chemin Joseph Astier, 26000 Valence",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-valence/"
+  },
+  "c09c94f3-35c3-48dc-8d02-b6637994dc39": {
+    "parloir_telephone": "03 21 23 08 13",
+    "parloir_horaires": "Lundi au vendredi, tours 8h15, 9h15, 10h15, 13h30, 14h30, 15h30 (45 min)",
+    "spip": "SPIP du Pas-de-Calais, Antenne Arras, 2 bis boulevard Vauban, BP 243, 62031 Arras Cedex",
+    "telephone_fallback": "03 21 21 34 00",
+    "adresse_fallback": "Maison d'arrêt d'Arras, 12 rue Carabiniers d'Artois, 62000 ARRAS",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-arras/"
+  },
+  "c2d14c43-9ec7-430c-b5e9-4a11a68b6347": {
+    "parloir_telephone": "0805 801 100",
+    "parloir_horaires": "Réservation mardi et jeudi 10h-13h ; parloirs lundi, mercredi et vendredi 13h30, 14h20, 15h10, 16h00, samedi à partir de 13h30",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-laon/"
+  },
+  "c340a88a-7c30-4a73-96b5-135e782e15d6": {
+    "parloir_telephone": "02 96 61 21 81",
+    "parloir_horaires": "Lundi au vendredi 13h30-16h30 (45 min); samedi possible sur justificatif professionnel",
+    "spip": "SPIP de Saint-Brieuc (milieu fermé); CPIP 02 96 44 83 10",
+    "chef_etablissement": "Mme Céline Domingo (directrice, selon la fiche)",
+    "telephone_fallback": "02 96 61 90 42",
+    "adresse_fallback": "Maison d'arrêt de Saint Brieuc, 1 rue des Fusillés BP 2228, 22028 SAINT-BRIEUC",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-saint-brieuc/"
+  },
+  "c4311bc2-48e6-41f9-866e-c83eac99446d": {
+    "parloir_telephone": "0825 889 591",
+    "parloir_horaires": "QCD week-end et jours fériés; QMA mar-dim",
+    "spip": "SPIP de Loire-Atlantique, 1 avenue des Lions, 44800 Saint-Herblain",
+    "telephone_fallback": "02 40 16 45 00",
+    "adresse_fallback": "QMA: Rue de la Mainguais, 44300 Nantes; QCD: 68 Boulevard Einstein, 44300 Nantes",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-nantes/"
+  },
+  "cf78abe2-f191-40d3-9635-d6c452525af4": {
+    "parloir_telephone": "0800 006 202",
+    "parloir_horaires": "Mardi au samedi, horaires selon quartier (MA/CD/mineurs)",
+    "spip": "SPIP du Vaucluse, 9 avenue Fontcouverte, 84918 AVIGNON CEDEX 9",
+    "telephone_fallback": "04 90 03 30 00",
+    "adresse_fallback": "CENTRE PÉNITENTIAIRE DU PONTET, 90 rue Panisset, CS 70017 LE PONTET, 84275 VEDENE CEDEX",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-avignon-le-pontet/"
+  },
+  "e07ef841-e635-49eb-aaac-7a455bbe1919": {
+    "parloir_telephone": "0800 73 04 17",
+    "parloir_horaires": "Mardi au samedi, 45 min (créneaux selon bâtiment)",
+    "spip": "SPIP du Haut-Rhin, 23 rue Berthe Molly, 68000 Colmar; milieu fermé Lutterbach 03 68 75 15 97 / 03 68 75 15 98",
+    "chef_etablissement": "Valérie Prats",
+    "telephone_fallback": "03 68 75 15 00",
+    "adresse_fallback": "Centre pénitentiaire de Mulhouse, allée du Chêne – RD 20, 68460 LUTTERBACH",
+    "source_url": "https://annuaire-prisons.fr/centre-penitentiaire-de-mulhouse-lutterbach/"
+  },
+  "ecd6ecff-0b9e-47f0-8eaf-a1dc208e5d3b": {
+    "parloir_telephone": "04 93 13 64 64 (tapez 1)",
+    "parloir_horaires": "Réservation mardi-vendredi 9h30-12h et 14h-15h30, samedi 8h30-11h30 ; parloirs 45 min",
+    "spip": "SPIP des Alpes-Maritimes, Antenne de Nice, 7 avenue Desambrois, 06000 Nice",
+    "telephone_fallback": "04 93 13 64 64",
+    "adresse_fallback": "Maison d'arrêt, 12 rue de la Gendarmerie, 06000 Nice",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-nice/"
+  },
+  "eefbe398-8ff9-4e41-b68a-717451097cbb": {
+    "parloir_telephone": "03 27 33 08 39 (mardi au samedi matin, 9h à 11h30)",
+    "parloir_horaires": "Selon statut/sexe : prévenus hommes mar/jeu/ven 13h15-15h15 ; condamnés hommes mar-sam 10h30-17h15 ; prévenues femmes mar/jeu/ven 9h45-10h15 ; condamnées femmes mer/sam 10h00-10h45",
+    "spip": "SPIP de Valenciennes – Nord, antenne de Valenciennes, Rue des Archers Bâtiment C, 59300 Valenciennes",
+    "telephone_fallback": "03 27 46 42 25",
+    "adresse_fallback": "Maison d’arrêt de Valenciennes, 75 rue Lomprez, 59300 Valenciennes",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-valenciennes/"
+  },
+  "f1e96136-336a-440f-bdab-cf0ef1511ad2": {
+    "parloir_telephone": "05 53 61 37 09",
+    "parloir_horaires": "Samedi, dimanche et jours fériés; 8h15-9h45, 10h00-11h30, 13h45-15h15, 15h30-17h00",
+    "spip": "Antenne Bergerac-Mauzac du SPIP (rattachée SPIP de Bordeaux), 67 rue Neuve d'Argenson, 24100 BERGERAC; 05 53 23 55 30",
+    "chef_etablissement": "Madame Nathalie Vernet-Thomines (directrice, selon la fiche)",
+    "telephone_fallback": "05 53 73 55 00",
+    "adresse_fallback": "Centre de détention, Sablière, 24150 MAUZAC ET GRAND CASTANG",
+    "source_url": "https://annuaire-prisons.fr/centre-de-detention-de-mauzac/"
+  },
+  "f6fd621b-d4ec-4872-a5ad-939ed602d8e7": {
+    "parloir_telephone": "05 34 09 03 89",
+    "parloir_horaires": "Réservation mardi, mercredi, samedi 9h-11h ; parloirs mardi/mercredi 14h, 14h50, 15h50, 16h40 ; samedi 9h-11h (double, sur demande) et 13h20, 14h15, 15h, 15h45, 16h30",
+    "spip": "SPIP Foix, 6 cours Irénée Cros, 09000 Foix ; milieu fermé 05 34 09 88 20 ; spip-ariege@justice.fr",
+    "telephone_fallback": "05 61 05 01 50",
+    "adresse_fallback": "Maison d'arrêt, 26 avenue du Général de Gaulle, 09000 Foix",
+    "source_url": "https://annuaire-prisons.fr/maison-arret-de-foix/"
+  }
+}

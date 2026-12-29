@@ -1,15 +1,18 @@
 {
   "source_api": "https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records",
-  "generated_at": "2026-12-29T17:52:50.073079+00:00",
+  "generated_at": "2026-12-29T18:25:25.747966+00:00",
   "counts": {
     "establishments": 188,
     "disps": 10,
-    "with_phone": 170,
+    "with_phone": 174,
     "with_fax": 164,
     "with_email": 0,
-    "with_address": 181,
+    "with_address": 182,
     "with_url_justice": 181,
     "with_description": 130,
+    "with_parloir_phone": 40,
+    "with_parloir_hours": 37,
+    "with_spip": 37,
     "with_capacity": 180,
     "by_type": {
       "centre_detention": 28,
@@ -21,5 +24,5 @@
     }
   },
   "matched_disp_count": 180,
-  "verified_rib_count": 22
+  "verified_rib_count": 110
 }
