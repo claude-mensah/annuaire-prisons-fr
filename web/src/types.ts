@@ -38,6 +38,8 @@ export interface Establishment {
   adresse_postale: AddressInfo | null;
   site_internet: string | null;
   url_service_public: string | null;
+  url_justice?: string | null;
+  description?: string | null;
   code_insee_commune: string | null;
   commune: string | null;
   code_departement: string | null;

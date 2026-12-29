@@ -43,6 +43,7 @@ DATA_DIR = ROOT_DIR / "data"
 PROCESSED_DIR = DATA_DIR / "processed"
 WEB_DATA_DIR = ROOT_DIR / "web" / "public" / "data"
 RIB_CONTRIBUES_PATH = DATA_DIR / "rib_contribues.json"
+JUSTICE_ENRICHMENT_PATH = DATA_DIR / "justice_gouv_enrichment.json"
 PRISONS_FR_DATA_PATH = (
     ROOT_DIR.parent / "prisons-fr-data" / "data" / "processed" / "establishments_latest.json"
 )
@@ -636,6 +637,56 @@ def match_establishment_to_stats(
     return None
 
 
+def is_valid_iban(iban: str | None) -> bool:
+    """Valide un IBAN selon la norme mathématique ISO 13616 (mod 97 == 1)."""
+    if not iban:
+        return False
+    normalized = re.sub(r"[^A-Za-z0-9]", "", iban).upper()
+    if not (15 <= len(normalized) <= 34):
+        return False
+    if not re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]+", normalized):
+        return False
+    if normalized.startswith("FR") and len(normalized) != 27:
+        return False
+    rearranged = normalized[4:] + normalized[:4]
+    numeric = "".join(ch if ch.isdigit() else str(ord(ch) - 55) for ch in rearranged)
+    return int(numeric) % 97 == 1
+
+
+def load_justice_enrichment(path: Path = JUSTICE_ENRICHMENT_PATH) -> dict[str, dict[str, Any]]:
+    """Charge le cache d'enrichissement officiel justice.gouv.fr."""
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as fh:
+        data = json.load(fh)
+    return data if isinstance(data, dict) else {}
+
+
+def _format_justice_address(entry: dict[str, Any]) -> dict[str, Any] | None:
+    """Formate l'adresse issue du JSON-LD officiel justice.gouv.fr."""
+    street = _clean_str(entry.get("streetAddress"))
+    postal_code = _clean_str(entry.get("postalCode"))
+    locality = _clean_str(entry.get("addressLocality"))
+    lignes = [street] if street else []
+    ville = " ".join(part for part in [postal_code, locality] if part) or None
+    if not lignes and not ville:
+        return None
+    full = ", ".join(lignes + ([ville] if ville else []))
+    return {
+        "lignes": lignes,
+        "code_postal": postal_code,
+        "commune": locality,
+        "full": full,
+        # Alias conservés pour compatibilité avec l'interface web existante
+        "type_adresse": "Adresse officielle",
+        "nom_commune": locality,
+        "pays": "France",
+        "complete": full,
+        "latitude": None,
+        "longitude": None,
+    }
+
+
 def load_contributed_ribs(path: Path = RIB_CONTRIBUES_PATH) -> dict[str, dict[str, Any]]:
     """Charge et valide les RIB vérifiés contribués dans data/rib_contribues.json."""
     if not path.exists():
@@ -652,8 +703,8 @@ def load_contributed_ribs(path: Path = RIB_CONTRIBUES_PATH) -> dict[str, dict[st
         iban = _clean_str(entry.get("iban"))
         source_url = _clean_str(entry.get("source_url"))
         verifie_le = _clean_str(entry.get("verifie_le"))
-        # N'accepte aucune entrée sans source vérifiable et date
-        if not iban or not source_url or not verifie_le:
+        # N'accepte aucune entrée sans source vérifiable, date et IBAN valide mod-97
+        if not iban or not source_url or not verifie_le or not is_valid_iban(iban):
             continue
         validated[str(estab_id)] = {
             "titulaire": _clean_str(entry.get("titulaire")),
@@ -677,9 +728,11 @@ def build_establishments(
     dept_names: dict[str, str],
     region_names: dict[str, str],
     session: requests.Session | None = None,
+    justice_enrichment: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Construit la liste normalisée et enrichie des établissements pénitentiaires."""
     disp_by_code = {d["code"]: d for d in disps}
+    justice_map = justice_enrichment or {}
     establishments: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
 
@@ -703,7 +756,27 @@ def build_establishments(
         adresse_postale = extract_postal_address(rec.get("adresse"))
         region_fallback, dept_fallback = parse_url_location(_clean_str(rec.get("url_service_public")))
 
-        commune = geo["commune"] or (adresse or {}).get("nom_commune")
+        # Enrichissement officiel justice.gouv.fr (JSON-LD)
+        j_info = justice_map.get(rec_id) or {}
+        if not adresse and j_info:
+            adresse = _format_justice_address(j_info)
+        elif adresse and "commune" not in adresse:
+            adresse["commune"] = adresse.get("nom_commune")
+            adresse["full"] = adresse.get("complete")
+
+        telephone = extract_primary_phone(rec.get("telephone"))
+        telephones = extract_phones(rec.get("telephone"))
+        j_tel = _clean_str(j_info.get("telephone"))
+        if not telephone and j_tel:
+            telephone = j_tel
+            if not telephones:
+                telephones = [{"valeur": j_tel, "description": "justice.gouv.fr"}]
+
+        telecopie = _clean_str(rec.get("telecopie")) or _clean_str(j_info.get("faxNumber"))
+        url_justice = _clean_str(j_info.get("url"))
+        description = _clean_str(j_info.get("description"))
+
+        commune = geo["commune"] or (adresse or {}).get("commune") or (adresse or {}).get("nom_commune")
         stats = match_establishment_to_stats(nom, type_code, commune, stats_records)
         disp_code = stats["disp_code"] if stats else None
         disp = disp_by_code.get(disp_code) if disp_code else None
@@ -715,14 +788,16 @@ def build_establishments(
                 "nom": nom,
                 "type_code": type_code,
                 "type_label": type_label,
-                "telephone": extract_primary_phone(rec.get("telephone")),
-                "telephones": extract_phones(rec.get("telephone")),
-                "telecopie": _clean_str(rec.get("telecopie")),
+                "telephone": telephone,
+                "telephones": telephones,
+                "telecopie": telecopie,
                 "email": _clean_str(rec.get("adresse_courriel")),
                 "adresse": adresse,
                 "adresse_postale": adresse_postale,
                 "site_internet": extract_website(rec.get("site_internet")),
                 "url_service_public": _clean_str(rec.get("url_service_public")),
+                "url_justice": url_justice,
+                "description": description,
                 "code_insee_commune": code_insee,
                 "commune": commune,
                 "code_departement": geo["code_departement"],
@@ -868,8 +943,9 @@ def main() -> None:
     print("3. Récupération des établissements pénitentiaires...")
     raw_estabs = fetch_all_records(ESTABLISHMENTS_WHERE, page_size=100, session=session)
 
-    print("4. Chargement optionnel de prisons-fr-data (lecture seule) et rib_contribues.json...")
+    print("4. Chargement optionnel de prisons-fr-data (lecture seule), justice_gouv_enrichment.json et rib_contribues.json...")
     stats_records = load_prisons_fr_data(PRISONS_FR_DATA_PATH)
+    justice_enrichment = load_justice_enrichment(JUSTICE_ENRICHMENT_PATH)
     contributed_ribs = load_contributed_ribs(RIB_CONTRIBUES_PATH)
 
     print("5. Construction et enrichissement des fiches...")
@@ -882,6 +958,7 @@ def main() -> None:
         dept_names,
         region_names,
         session=session,
+        justice_enrichment=justice_enrichment,
     )
     rules_national = build_rules_national()
 
@@ -896,8 +973,11 @@ def main() -> None:
             "establishments": len(establishments),
             "disps": len(disps),
             "with_phone": sum(1 for e in establishments if e["telephone"]),
+            "with_fax": sum(1 for e in establishments if e["telecopie"]),
             "with_email": sum(1 for e in establishments if e["email"]),
             "with_address": sum(1 for e in establishments if e["adresse"]),
+            "with_url_justice": sum(1 for e in establishments if e["url_justice"]),
+            "with_description": sum(1 for e in establishments if e["description"]),
             "with_capacity": sum(1 for e in establishments if e["capacite_operationnelle"] is not None),
             "by_type": dict(sorted(type_counts.items())),
         },

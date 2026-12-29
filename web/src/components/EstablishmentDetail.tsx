@@ -364,18 +364,40 @@ export function EstablishmentDetail({
             )}
 
             <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-              <CopyButton
-                text={contactSummary}
-                label="Copier la fiche contact"
-                copiedLabel="Fiche copiée"
-                variant="primary"
-              />
+              <div className="flex flex-wrap items-center gap-2">
+                <CopyButton
+                  text={contactSummary}
+                  label="Copier la fiche contact"
+                  copiedLabel="Fiche copiée"
+                  variant="primary"
+                />
+                {est.url_justice && (
+                  <a
+                    href={est.url_justice}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slateaccent transition-colors hover:border-slateaccent/40 hover:bg-slate-50"
+                  >
+                    <span>Fiche justice.gouv.fr</span>
+                    <ExternalLink className="h-3 w-3" />
+                  </a>
+                )}
+              </div>
               {est.date_modification && (
                 <span className="text-[11px] text-slate-400">
                   Fiche source MAJ {formatShortDate(est.date_modification)}
                 </span>
               )}
             </div>
+
+            {est.description && (
+              <details className="rounded-lg border border-slate-200 bg-slate-50/50 px-3 py-2 text-xs text-slate-600">
+                <summary className="cursor-pointer font-semibold text-slate-700 hover:text-slateaccent">
+                  Présentation officielle (Ministère de la Justice)
+                </summary>
+                <p className="mt-1.5 leading-relaxed whitespace-pre-line">{est.description}</p>
+              </details>
+            )}
           </div>
         )}
 

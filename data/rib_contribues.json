@@ -1,1 +1,222 @@
-{}
+{
+  "9ef708d1-f364-4913-9057-24fb819c470b": {
+    "titulaire": "CP PARIS LA SANTE REGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1750 0000 0010 0073 315",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2026/05/RIB-CP-PLS-2026.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2026-05-20) — IBAN validé ISO 13616 mod-97."
+  },
+  "935f38d8-9cce-420c-b9bf-23add151c6da": {
+    "titulaire": "détenue titulaire d’un compte nominatif",
+    "iban": "FR76 1007 1400 0000 0010 0017 867",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2024/11/RIB-site-internet-1-12-2024_MDM.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2024-11-27) — IBAN validé ISO 13616 mod-97."
+  },
+  "418c4a1c-b16c-4066-894a-53a66a35e1b5": {
+    "titulaire": "1) Nom du titulaire du compte à créditer : AP-CD Neuvic-Régie des comptes nominatifs",
+    "iban": "FR76 1007 1240 0000 0010 0022 545",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2022/10/RIB.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2022-10-03) — IBAN validé ISO 13616 mod-97."
+  },
+  "64b1d6f2-4b33-426c-a296-f3699c6f4d7c": {
+    "titulaire": "Identification du régisseur titulaire du compte :",
+    "iban": "FR76 1007 1420 0000 0010 0313 011",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2022/09/RIB-ROANNE.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2022-09-20) — IBAN validé ISO 13616 mod-97."
+  },
+  "a4d9673a-4719-45f2-8417-fddf437d0183": {
+    "titulaire": "Titulaire du compte : Régie des comptes nominatifs de la maison d’arrêt de Villepinte",
+    "iban": "FR76 1007 1930 0000 0010 0116 819",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2022/08/RIBVillepinte_2.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2022-08-04) — IBAN validé ISO 13616 mod-97."
+  },
+  "aaf0ce19-e61a-43a6-a99e-9676a66e9ad1": {
+    "titulaire": "RIB du compte de la régie - MA Osny (AP-régie des comptes nominatifs)",
+    "iban": "FR76 1007 1950 0000 0010 0079 544",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2020/01/RIBOsny.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2020-01-21) — IBAN validé ISO 13616 mod-97."
+  },
+  "1e695aa1-7dc7-4d95-b1be-efc49229c1d4": {
+    "titulaire": "Régie des comptes nominatifs CP Béziers",
+    "iban": "FR76 1007 1340 0000 0010 0406 530",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBBeziers-1.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-12-17) — IBAN validé ISO 13616 mod-97."
+  },
+  "2ab56f7a-56fa-4f85-949a-92e3f91fba26": {
+    "titulaire": "Régisseur des comptes nominatifs — Maison d'arrêt de Lyon-Corbas",
+    "iban": "FR76 1007 1690 0000 0010 0461 590",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBCorbas.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-12-06) — IBAN validé ISO 13616 mod-97."
+  },
+  "d5fe1c80-017b-46f1-a50e-ad087df07650": {
+    "titulaire": "RÉGIE DES COMPTES NOMINATIFS",
+    "iban": "FR76 1007 1630 0000 0010 0383 295",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/12/RIBRiom.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-12-02) — IBAN validé ISO 13616 mod-97."
+  },
+  "db9cd881-3eab-452f-ad8c-b2058954d678": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Longuenesse",
+    "iban": "FR76 1007 1620 0000 0010 0195 662",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/10/RIBLonguenesse.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-10-24) — IBAN validé ISO 13616 mod-97."
+  },
+  "cde6dca6-2ccc-4bba-8470-34fd29ea7d15": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire du Havre",
+    "iban": "FR76 1007 1760 0000 0010 0007 875",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBLeHavre-1.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-08-14) — IBAN validé ISO 13616 mod-97."
+  },
+  "da4b7bc8-2208-4c93-b35d-d1f5ce3f7c09": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Poitiers-Vivonne",
+    "iban": "FR76 1007 1860 0000 0010 0303 202",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBPoitiers.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-08-14) — IBAN validé ISO 13616 mod-97."
+  },
+  "fd50c448-9df0-47a4-a277-536af9e75a99": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire du Mans-Les-Croisettes",
+    "iban": "FR76 1007 1720 0000 0010 0062 831",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/08/RIBLeMans.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-08-08) — IBAN validé ISO 13616 mod-97."
+  },
+  "c0a40801-2090-4444-be47-bd8800c62ab3": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Rennes",
+    "iban": "FR76 1007 1350 0000 0010 0504 826",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/07/RIBRennes.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-07-07) — IBAN validé ISO 13616 mod-97."
+  },
+  "6f841610-13cc-4627-ae3a-1cb46b4d79fd": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Maubeuge",
+    "iban": "FR76 1007 1590 0000 0010 1785 872",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2019/04/RIBMaubeuge.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2019-04-03) — IBAN validé ISO 13616 mod-97."
+  },
+  "946c38ca-bb02-4c93-aee4-e802d98792fe": {
+    "titulaire": "Régisseur des comptes nominatifs — Maison d'arrêt de Grasse",
+    "iban": "FR76 1007 1060 0000 0010 0560 944",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2018/07/RIBGrasse.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2018-07-23) — IBAN validé ISO 13616 mod-97."
+  },
+  "ced89c7a-8cf1-493d-8be9-0abfe609655e": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Orléans-Saran",
+    "iban": "FR76 1007 1450 0000 0010 0079 637",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2018/03/RIBOrleans.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2018-03-20) — IBAN validé ISO 13616 mod-97."
+  },
+  "1f54c2c8-6a45-4aa6-b563-81c20e042a34": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Toulon-La Farlède",
+    "iban": "FR76 1007 1830 0000 0010 0650 066",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Toulon.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+  },
+  "4b0a907d-f074-4af3-bddc-fefc8928e466": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Alençon-Condé sur Sarthe",
+    "iban": "FR76 1007 1610 0000 0010 0574 315",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Conde.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+  },
+  "e18ff26c-4172-40e4-8a0a-ccaa66f4f250": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre de détention de Châteaudun",
+    "iban": "FR76 1007 1280 0000 0010 0027 147",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Chateaudun.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+  },
+  "7f360668-f764-4f5b-b90d-31cb49d52fd9": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire de Châteauroux",
+    "iban": "FR76 1007 1360 0000 0010 0011 713",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Chateauroux.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-28) — IBAN validé ISO 13616 mod-97."
+  },
+  "8405330a-121a-42c1-89e4-386273a7015a": {
+    "titulaire": "Régisseur des comptes nominatifs — Centre pénitentiaire d'Aix-Luynes",
+    "iban": "FR76 1007 1130 0000 0010 0614 442",
+    "bic": "TRPUFRP1",
+    "banque": "Trésor Public",
+    "reference_virement": "NOM PRÉNOM - N° ÉCROU",
+    "source_url": "https://familles.gepsa.fr/wp-content/uploads/2017/12/RIB_Aix.pdf",
+    "verifie_le": "2026-12-29",
+    "notes": "Source officielle GEPSA (publication 2017-12-27) — IBAN validé ISO 13616 mod-97."
+  }
+}

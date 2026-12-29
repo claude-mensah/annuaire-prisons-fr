@@ -21,6 +21,7 @@ from scripts.build_directory import (
     extract_place_key,
     extract_primary_phone,
     extract_website,
+    is_valid_iban,
     load_contributed_ribs,
     match_establishment_to_stats,
     normalize_name,
@@ -136,14 +137,32 @@ def test_match_establishment_to_stats() -> None:
     assert unmatched is None
 
 
+def test_is_valid_iban_mod97() -> None:
+    # Exemples officiels ISO 13616 / documentation bancaire (checksum mod-97 == 1)
+    assert is_valid_iban("FR76 3000 6000 0112 3456 7890 189") is True
+    assert is_valid_iban("FR7630006000011234567890189") is True
+    assert is_valid_iban("FR76 3000 4000 0312 3456 7890 143") is True
+    # Checksum invalide, longueur incorrecte, vide
+    assert is_valid_iban("FR76 3000 6000 0112 3456 7890 188") is False
+    assert is_valid_iban("FR7600000000000000000000001") is False
+    assert is_valid_iban("FR76123") is False
+    assert is_valid_iban("") is False
+    assert is_valid_iban(None) is False
+
+
 def test_load_contributed_ribs_rejects_unverified_entries(tmp_path: Path) -> None:
     sample = tmp_path / "ribs.json"
     sample.write_text(
         json.dumps(
             {
-                "id-missing-source": {"iban": "FR7600000000000000000000000"},
-                "id-valid": {
+                "id-missing-source": {"iban": "FR7630006000011234567890189"},
+                "id-bad-mod97": {
                     "iban": "FR7600000000000000000000001",
+                    "source_url": "https://www.justice.gouv.fr/example",
+                    "verifie_le": "2026-12-29",
+                },
+                "id-valid": {
+                    "iban": "FR76 3000 6000 0112 3456 7890 189",
                     "source_url": "https://www.justice.gouv.fr/example",
                     "verifie_le": "2026-12-29",
                 },
@@ -153,6 +172,7 @@ def test_load_contributed_ribs_rejects_unverified_entries(tmp_path: Path) -> Non
     )
     ribs = load_contributed_ribs(sample)
     assert "id-missing-source" not in ribs
+    assert "id-bad-mod97" not in ribs
     assert "id-valid" in ribs
 
 
@@ -163,7 +183,9 @@ def test_rib_contribues_file_has_no_fake_ibans() -> None:
     for estab_id, entry in content.items():
         assert isinstance(estab_id, str)
         assert entry.get("iban")
+        assert is_valid_iban(entry["iban"]), f"Invalid mod-97 IBAN for {estab_id}: {entry['iban']}"
         assert entry.get("source_url")
+        assert entry.get("source_url").startswith("https://")
         assert entry.get("verifie_le")
 
 
@@ -193,9 +215,12 @@ def test_processed_files_schema_integrity_and_no_duplicates() -> None:
         "type_code",
         "type_label",
         "telephone",
+        "telecopie",
         "email",
         "adresse",
         "url_service_public",
+        "url_justice",
+        "description",
         "commune",
         "code_departement",
         "departement",
@@ -210,10 +235,13 @@ def test_processed_files_schema_integrity_and_no_duplicates() -> None:
     contributed = json.loads(RIB_CONTRIBUES_PATH.read_text(encoding="utf-8"))
     for est in establishments:
         assert required_fields.issubset(est.keys())
+        if est["adresse"] is not None:
+            assert {"lignes", "code_postal", "commune", "full"}.issubset(est["adresse"].keys())
         # Zéro RIB inventé : si absent du registre vérifié, rib doit valoir None
         if est["id"] not in contributed:
             assert est["rib"] is None, f"Unexpected RIB for {est['id']}"
         else:
+            assert is_valid_iban(est["rib"]["iban"]), f"Invalid IBAN in establishments.json for {est['id']}"
             assert est["rib"]["source_url"]
             assert est["rib"]["verifie_le"]
 
