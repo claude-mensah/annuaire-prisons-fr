@@ -1,0 +1,22 @@
+{
+  "source_api": "https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records",
+  "generated_at": "2026-12-29T17:33:47.370034+00:00",
+  "counts": {
+    "establishments": 188,
+    "disps": 10,
+    "with_phone": 170,
+    "with_email": 0,
+    "with_address": 0,
+    "with_capacity": 180,
+    "by_type": {
+      "centre_detention": 28,
+      "centre_penitentiaire": 67,
+      "csl": 9,
+      "esm": 6,
+      "maison_arret": 73,
+      "maison_centrale": 5
+    }
+  },
+  "matched_disp_count": 180,
+  "verified_rib_count": 0
+}

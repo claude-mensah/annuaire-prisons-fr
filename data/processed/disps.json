@@ -1,0 +1,462 @@
+[
+  {
+    "id": "8ea47085-9dee-46b7-9ee8-47bd83de62d6",
+    "code": "DISP BORDEAUX",
+    "nom": "Direction interrégionale des services pénitentiaires Sud-Ouest - Bordeaux",
+    "telephone": "05 54 52 84 00",
+    "telephones": [
+      {
+        "valeur": "05 54 52 84 00",
+        "description": null
+      }
+    ],
+    "telecopie": "05 56 44 04 11",
+    "email": null,
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/gironde/8ea47085-9dee-46b7-9ee8-47bd83de62d6",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "188 rue de Pessac"
+      ],
+      "code_postal": "33000",
+      "nom_commune": "Bordeaux",
+      "pays": "France",
+      "complete": "188 rue de Pessac, 33000 Bordeaux",
+      "latitude": 44.827423,
+      "longitude": -0.585963
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "188 rue de Pessac",
+        "CS 21509"
+      ],
+      "code_postal": "33062",
+      "nom_commune": "Bordeaux Cedex",
+      "pays": "France",
+      "complete": "188 rue de Pessac, CS 21509, 33062 Bordeaux Cedex",
+      "latitude": 44.827423,
+      "longitude": -0.585963
+    },
+    "code_insee_commune": "33063",
+    "commune": "Bordeaux",
+    "code_departement": "33",
+    "departement": "Gironde",
+    "region": "Nouvelle-Aquitaine",
+    "date_modification": "2025-12-12T16:23:21+00:00"
+  },
+  {
+    "id": "ae2c2bb7-09dc-4ce2-932b-aea4fb4c5ab5",
+    "code": "DISP DIJON",
+    "nom": "Direction interrégionale des services pénitentiaires Grand-Centre - Dijon",
+    "telephone": "03 80 72 50 00",
+    "telephones": [
+      {
+        "valeur": "03 80 72 50 00",
+        "description": null
+      }
+    ],
+    "telecopie": null,
+    "email": "diffusion.disp-dijon@justice.fr",
+    "site_internet": "https://www.justice.gouv.fr/",
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/bourgogne-franche-comte/cote-d-or/ae2c2bb7-09dc-4ce2-932b-aea4fb4c5ab5",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "72 A rue d'Auxonne"
+      ],
+      "code_postal": "21000",
+      "nom_commune": "Dijon",
+      "pays": "France",
+      "complete": "72 A rue d'Auxonne, 21000 Dijon",
+      "latitude": 47.3272,
+      "longitude": 5.04399
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "72 A rue d'Auxonne",
+        "BP 13331"
+      ],
+      "code_postal": "21033",
+      "nom_commune": "Dijon Cedex",
+      "pays": null,
+      "complete": "72 A rue d'Auxonne, BP 13331, 21033 Dijon Cedex",
+      "latitude": null,
+      "longitude": null
+    },
+    "code_insee_commune": "21231",
+    "commune": "Dijon",
+    "code_departement": "21",
+    "departement": "Côte-d'Or",
+    "region": "Bourgogne-Franche-Comté",
+    "date_modification": "2026-10-14T16:14:14+00:00"
+  },
+  {
+    "id": "e05975bf-da41-4ee5-9e9f-a3d59763bbad",
+    "code": "DISP LILLE",
+    "nom": "Direction interrégionale des services pénitentiaires Grand-Nord - Lille",
+    "telephone": "03 20 63 66 66",
+    "telephones": [
+      {
+        "valeur": "03 20 63 66 66",
+        "description": null
+      }
+    ],
+    "telecopie": "03 20 54 40 64",
+    "email": null,
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/hauts-de-france/nord/e05975bf-da41-4ee5-9e9f-a3d59763bbad",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "123 rue Nationale"
+      ],
+      "code_postal": "59000",
+      "nom_commune": "Lille",
+      "pays": "France",
+      "complete": "123 rue Nationale, 59000 Lille",
+      "latitude": 50.634113,
+      "longitude": 3.055984
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "123 rue Nationale",
+        "BP 765"
+      ],
+      "code_postal": "59034",
+      "nom_commune": "Lille Cedex",
+      "pays": "France",
+      "complete": "123 rue Nationale, BP 765, 59034 Lille Cedex",
+      "latitude": 50.634113,
+      "longitude": 3.055984
+    },
+    "code_insee_commune": "59350",
+    "commune": "Lille",
+    "code_departement": "59",
+    "departement": "Nord",
+    "region": "Hauts-de-France",
+    "date_modification": "2025-12-12T15:35:31+00:00"
+  },
+  {
+    "id": "50b31673-fb89-42ee-b246-98ecd2548a02",
+    "code": "DISP LYON",
+    "nom": "Direction interrégionale des services pénitentiaires Auvergne-Rhône-Alpes - Lyon",
+    "telephone": "04 87 24 95 00",
+    "telephones": [
+      {
+        "valeur": "04 87 24 95 00",
+        "description": null
+      }
+    ],
+    "telecopie": "04 87 24 95 01",
+    "email": null,
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/rhone/50b31673-fb89-42ee-b246-98ecd2548a02",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "19 rue Crépet"
+      ],
+      "code_postal": "69007",
+      "nom_commune": "Lyon",
+      "pays": "France",
+      "complete": "19 rue Crépet, 69007 Lyon",
+      "latitude": 45.739185,
+      "longitude": 4.835174
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "19 rue Crépet",
+        "CS 70607"
+      ],
+      "code_postal": "69366",
+      "nom_commune": "Lyon Cedex 07",
+      "pays": "France",
+      "complete": "19 rue Crépet, CS 70607, 69366 Lyon Cedex 07",
+      "latitude": 45.739185,
+      "longitude": 4.835174
+    },
+    "code_insee_commune": "69383",
+    "commune": "Lyon",
+    "code_departement": "69",
+    "departement": "Rhône",
+    "region": "Auvergne-Rhône-Alpes",
+    "date_modification": "2026-02-16T16:24:08+00:00"
+  },
+  {
+    "id": "36159358-77c0-4a2e-8a81-fb1024aadfca",
+    "code": "DISP MARSEILLE",
+    "nom": "Direction interrégionale des services pénitentiaires Sud-Est - Marseille",
+    "telephone": "04 91 40 86 40",
+    "telephones": [
+      {
+        "valeur": "04 91 40 86 40",
+        "description": null
+      }
+    ],
+    "telecopie": "04 91 40 08 87",
+    "email": null,
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/provence-alpes-cote-d-azur/bouches-du-rhone/36159358-77c0-4a2e-8a81-fb1024aadfca",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "4 traverse de Rabat"
+      ],
+      "code_postal": "13009",
+      "nom_commune": "Marseille",
+      "pays": "France",
+      "complete": "4 traverse de Rabat, 13009 Marseille",
+      "latitude": 43.23707,
+      "longitude": 5.413299
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "4 traverse de Rabat",
+        "BP 121"
+      ],
+      "code_postal": "13277",
+      "nom_commune": "Marseille Cedex 09",
+      "pays": "France",
+      "complete": "4 traverse de Rabat, BP 121, 13277 Marseille Cedex 09",
+      "latitude": 43.23707,
+      "longitude": 5.413299
+    },
+    "code_insee_commune": "13209",
+    "commune": "Marseille",
+    "code_departement": "13",
+    "departement": "Bouches-du-Rhône",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "date_modification": "2026-05-15T16:06:14+00:00"
+  },
+  {
+    "id": "73f24d01-fb65-4fbf-a3b1-f3b31156caee",
+    "code": "DISP PARIS",
+    "nom": "Direction interrégionale des services pénitentiaires Île-de-France - Paris",
+    "telephone": "01 46 15 91 00",
+    "telephones": [
+      {
+        "valeur": "01 46 15 91 00",
+        "description": null
+      }
+    ],
+    "telecopie": "01 47 02 25 40",
+    "email": "sve.disp-paris@justice.fr",
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/ile-de-france/val-de-marne/73f24d01-fb65-4fbf-a3b1-f3b31156caee",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "3 avenue de la Division-Leclerc"
+      ],
+      "code_postal": "94260",
+      "nom_commune": "Fresnes",
+      "pays": "France",
+      "complete": "3 avenue de la Division-Leclerc, 94260 Fresnes",
+      "latitude": 48.757545,
+      "longitude": 2.324537
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "3 avenue de la Division-Leclerc",
+        "BP 103"
+      ],
+      "code_postal": "94267",
+      "nom_commune": "Fresnes Cedex",
+      "pays": "France",
+      "complete": "3 avenue de la Division-Leclerc, BP 103, 94267 Fresnes Cedex",
+      "latitude": 48.76044,
+      "longitude": 2.320626
+    },
+    "code_insee_commune": "94034",
+    "commune": "Fresnes",
+    "code_departement": "94",
+    "departement": "Val-de-Marne",
+    "region": "Île-de-France",
+    "date_modification": "2026-10-07T16:09:51+00:00"
+  },
+  {
+    "id": "abec373a-cc79-4abd-94a2-9b4d75cbf895",
+    "code": "DISP RENNES",
+    "nom": "Direction interrégionale des services pénitentiaires Grand-Ouest - Rennes",
+    "telephone": "02 99 26 89 00",
+    "telephones": [
+      {
+        "valeur": "02 99 26 89 00",
+        "description": null
+      }
+    ],
+    "telecopie": null,
+    "email": "sve.disp-rennes@justice.fr",
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/bretagne/ille-et-vilaine/abec373a-cc79-4abd-94a2-9b4d75cbf895",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "18 bis rue de Châtillon"
+      ],
+      "code_postal": "35000",
+      "nom_commune": "Rennes",
+      "pays": "France",
+      "complete": "18 bis rue de Châtillon, 35000 Rennes",
+      "latitude": 48.101864,
+      "longitude": -1.674662
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "18 bis rue de Châtillon",
+        "CS 23131"
+      ],
+      "code_postal": "35031",
+      "nom_commune": "Rennes Cedex",
+      "pays": "France",
+      "complete": "18 bis rue de Châtillon, CS 23131, 35031 Rennes Cedex",
+      "latitude": 48.101864,
+      "longitude": -1.674662
+    },
+    "code_insee_commune": "35238",
+    "commune": "Rennes",
+    "code_departement": "35",
+    "departement": "Ille-et-Vilaine",
+    "region": "Bretagne",
+    "date_modification": "2026-06-02T11:14:06+00:00"
+  },
+  {
+    "id": "e700a045-71a8-42ed-b1af-4b05f6c3632d",
+    "code": "DISP STRASBOURG",
+    "nom": "Direction interrégionale des services pénitentiaires Grand-Est - Strasbourg",
+    "telephone": "03 88 56 81 00",
+    "telephones": [
+      {
+        "valeur": "03 88 56 81 00",
+        "description": null
+      }
+    ],
+    "telecopie": "03 88 28 30 65",
+    "email": null,
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/grand-est/bas-rhin/e700a045-71a8-42ed-b1af-4b05f6c3632d",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "19 rue Eugène-Delacroix"
+      ],
+      "code_postal": "67000",
+      "nom_commune": "Strasbourg",
+      "pays": "France",
+      "complete": "19 rue Eugène-Delacroix, 67000 Strasbourg",
+      "latitude": 48.57983,
+      "longitude": 7.761454
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "19 rue Eugène-Delacroix",
+        "BP 16"
+      ],
+      "code_postal": "67035",
+      "nom_commune": "Strasbourg Cedex 2",
+      "pays": "France",
+      "complete": "19 rue Eugène-Delacroix, BP 16, 67035 Strasbourg Cedex 2",
+      "latitude": 48.566933,
+      "longitude": 7.729431
+    },
+    "code_insee_commune": "67482",
+    "commune": "Strasbourg",
+    "code_departement": "67",
+    "departement": "Bas-Rhin",
+    "region": "Grand Est",
+    "date_modification": "2025-12-12T15:20:34+00:00"
+  },
+  {
+    "id": "fa5eb07e-bdf0-48e7-ab90-be6450430338",
+    "code": "DISP TOULOUSE",
+    "nom": "Direction interrégionale des services pénitentiaires Sud - Toulouse",
+    "telephone": "05 62 30 58 10",
+    "telephones": [
+      {
+        "valeur": "05 62 30 58 10",
+        "description": null
+      }
+    ],
+    "telecopie": null,
+    "email": "sve.disp-toulouse@justice.fr",
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/occitanie/haute-garonne/fa5eb07e-bdf0-48e7-ab90-be6450430338",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "2 boulevard Armand-Duportal",
+        "Cité administrative Bâtiment G"
+      ],
+      "code_postal": "31000",
+      "nom_commune": "Toulouse",
+      "pays": "France",
+      "complete": "2 boulevard Armand-Duportal, Cité administrative Bâtiment G, 31000 Toulouse",
+      "latitude": 43.60521,
+      "longitude": 1.43516
+    },
+    "adresse_postale": {
+      "type_adresse": "Adresse postale",
+      "lignes": [
+        "Cité administrative Bâtiment G",
+        "2 boulevard Armand-Duportal",
+        "CS 81501"
+      ],
+      "code_postal": "31015",
+      "nom_commune": "Toulouse Cedex 6",
+      "pays": "France",
+      "complete": "Cité administrative Bâtiment G, 2 boulevard Armand-Duportal, CS 81501, 31015 Toulouse Cedex 6",
+      "latitude": 43.60521,
+      "longitude": 1.43516
+    },
+    "code_insee_commune": "31555",
+    "commune": "Toulouse",
+    "code_departement": "31",
+    "departement": "Haute-Garonne",
+    "region": "Occitanie",
+    "date_modification": "2026-04-29T15:03:42+00:00"
+  },
+  {
+    "id": "54a8aa89-4e2b-4d8b-8727-953d0682e03b",
+    "code": "DSPOM",
+    "nom": "Direction interrégionale des services pénitentiaires Outre-mer - Ivry-sur-Seine",
+    "telephone": "01 87 36 47 00",
+    "telephones": [
+      {
+        "valeur": "01 87 36 47 00",
+        "description": null
+      }
+    ],
+    "telecopie": null,
+    "email": null,
+    "site_internet": null,
+    "url_service_public": "https://lannuaire.service-public.gouv.fr/ile-de-france/val-de-marne/54a8aa89-4e2b-4d8b-8727-953d0682e03b",
+    "adresse": {
+      "type_adresse": "Adresse",
+      "lignes": [
+        "48 rue Denis-Papin"
+      ],
+      "code_postal": "94200",
+      "nom_commune": "Ivry-sur-Seine",
+      "pays": null,
+      "complete": "48 rue Denis-Papin, 94200 Ivry-sur-Seine",
+      "latitude": 48.8132,
+      "longitude": 2.3935
+    },
+    "adresse_postale": null,
+    "code_insee_commune": "94041",
+    "commune": "Ivry-sur-Seine",
+    "code_departement": "94",
+    "departement": "Val-de-Marne",
+    "region": "Île-de-France",
+    "date_modification": "2025-12-12T16:14:21+00:00"
+  }
+]

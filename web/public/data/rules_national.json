@@ -1,0 +1,68 @@
+{
+  "updated_at": "2026-12-29",
+  "sources": [
+    {
+      "label": "Service-Public.gouv.fr — Personne détenue : droit de visite, courrier, argent, téléphone",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14149"
+    },
+    {
+      "label": "Observatoire International des Prisons (OIP) — Guide du prisonnier",
+      "url": "https://oip.org"
+    }
+  ],
+  "sections": [
+    {
+      "id": "argent",
+      "titre": "Argent & virement (compte nominatif)",
+      "resume": "L'envoi d'argent s'effectue par virement bancaire vers le compte nominatif de l'établissement (RIB à demander directement au greffe ou à la régie des comptes nominatifs). Les espèces et les mandats cash sont interdits.",
+      "points": [
+        "Indiquer obligatoirement le nom, prénom et numéro d'écrou de la personne détenue en libellé.",
+        "Ne jamais utiliser un RIB non vérifié ou transmis par une source non officielle.",
+        "Les sommes versées alimentent la part disponible (achats en cantine), la part réservée aux parties civiles et la part pécule."
+      ],
+      "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14149"
+    },
+    {
+      "id": "permis_visite",
+      "titre": "Permis de visite (parloir)",
+      "resume": "L'accès au parloir nécessite un permis de visite préalable. L'autorité compétente dépend du statut pénal de la personne détenue.",
+      "points": [
+        "Personne prévenue (en attente de jugement) : demande à adresser au juge d'instruction ou au procureur de la République chargé du dossier.",
+        "Personne condamnée (définitivement) : demande à adresser au chef de l'établissement pénitentiaire.",
+        "Pièces usuelles : formulaire Cerfa n°13960*02, pièce d'identité, 2 photos d'identité et justificatif de lien familial le cas échéant."
+      ],
+      "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14149"
+    },
+    {
+      "id": "courrier",
+      "titre": "Courrier",
+      "resume": "Les personnes détenues peuvent envoyer et recevoir des lettres sans limitation de nombre ni de longueur, sous réserve des règles de sécurité et d'instruction.",
+      "points": [
+        "Faire figurer lisiblement le nom, le prénom et le numéro d'écrou sur l'enveloppe.",
+        "Le courrier entrant et sortant peut être lu et contrôlé par l'administration, sauf exceptions protégées (avocat, autorités judiciaires, Contrôleur général des lieux de privation de liberté, etc.).",
+        "Pour une personne prévenue, le juge d'instruction peut interdire la correspondance ou soumettre son contrôle."
+      ],
+      "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14149"
+    },
+    {
+      "id": "colis_linge",
+      "titre": "Colis & linge",
+      "resume": "L'envoi libre de colis alimentaires ou d'objets par la poste est interdit. L'apport ou l'envoi de linge et de vêtements est encadré par chaque établissement.",
+      "points": [
+        "Les dépôts de linge (lors des parloirs ou par colis autorisé) sont contrôlés et doivent respecter les listes d'articles autorisés propres à l'établissement.",
+        "Pour les objets particuliers (livres, lunettes, matériel autorisé), vérifier les modalités auprès de l'établissement ou de la DISP de rattachement."
+      ],
+      "source_url": "https://oip.org"
+    },
+    {
+      "id": "telephone",
+      "titre": "Téléphone",
+      "resume": "Les personnes détenues ne peuvent pas détenir de téléphone portable. Les appels sortants passent par les téléphones autorisés en détention vers une liste de numéros validés.",
+      "points": [
+        "Un proche ne peut pas appeler directement une personne détenue : c'est elle qui appelle.",
+        "Le numéro appelé doit être préalablement inscrit et validé (avec justificatif d'identité/facture) ; pour les prévenus, l'accord de l'autorité judiciaire est requis."
+      ],
+      "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14149"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: Proposer ou corriger un RIB / des infos établissement
+description: Ajoutez un RIB officiel vérifié ou signalez une mise à jour de contact / règle locale pour un établissement pénitentiaire.
+title: "[RIB / Info] Nom de l'établissement"
+labels: ["donnees", "verification-requise"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de contribuer à l'exactitude de **Annuaire Prisons FR**.
+        **Important** : aucune donnée bancaire (RIB/IBAN) n'est publiée sans **lien vers une source officielle vérifiable** (livret d'accueil PDF, `justice.gouv.fr`, `gepsa.fr`, etc.).
+  - type: input
+    id: etablissement
+    attributes:
+      label: Nom de l'établissement (et ID si connu)
+      placeholder: "ex. Maison d'arrêt de Montbéliard"
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Lien de la source officielle vérifiable
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: iban
+    attributes:
+      label: IBAN officiel (laisser vide si simple correction de contact)
+      placeholder: "FR76 ..."
+    validations:
+      required: false
+  - type: input
+    id: bic
+    attributes:
+      label: BIC (optionnel)
+      placeholder: "TRPUFRP1..."
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Titulaire du compte, règles locales ou correction à apporter
+      placeholder: "Indiquez le libellé exact exigé ou le contact corrigé."
+    validations:
+      required: false
